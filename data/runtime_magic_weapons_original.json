@@ -1,0 +1,1111 @@
+{
+  "schema": 1,
+  "native": {
+    "binary": "ps2_research/split_unpacked/config.arm64_v8a/lib/arm64-v8a/libil2cpp.so",
+    "get_WeaponDmgM": {
+      "rva": "0x1EC9F30",
+      "result": "int",
+      "formula": "weapon.get_ExtraMagicAtk() + stats.DCMPBNHCAJI()",
+      "calls": [
+        "0x29E812C at +0x70",
+        "0x1F372D8 at +0x84"
+      ]
+    },
+    "get_ExtraMagicAtk": {
+      "rva": "0x29E812C",
+      "reads": "ObscuredInt at ItemAsset+0x2BC"
+    },
+    "stats_DCMPBNHCAJI": {
+      "rva": "0x1F372D8",
+      "reads": "five ObscuredInt entries in stats array at PlayerController+0x120, offsets +0x20..+0x60, summed"
+    },
+    "castMagic_enum": {
+      "name": "ABEHJECOGHC",
+      "type_def_index": 945,
+      "dump_line": 198029,
+      "values": {
+        "Healing": 10008,
+        "Healing2": 10009,
+        "Healing3": 10010,
+        "Healing4": 10011,
+        "Healing5": 10012,
+        "Healing6": 10013,
+        "Healing7": 10014
+      }
+    },
+    "raw_weapon_nonzero_extra_magic_atk": 24,
+    "raw_magic_flag_true": [
+      "444_IronFist",
+      "448_IronFist2",
+      "449_IronFist3",
+      "450_IronFist4",
+      "653_IronFist5"
+    ]
+  },
+  "bridge": {
+    "offensive_channel": "Positive weapon raw extra_magic_atk routes the existing attack through modeled get_WeaponDmgM. This 17-item selection is a remake bridge: native consumers of get_WeaponDmgM versus physical get_WeaponDmg are not fully traced.",
+    "raw_attack": "Base magic attack = weapon extra_magic_atk + sum raw extra_magic_atk worn in armor/ring/hat/shield. No physical damage term, level term, crit or elemental modifier is added to modeled base.",
+    "stats_bridge": "Native stats.DCMPBNHCAJI sums five player stat entries. Godot currently models only equipment raw extra_magic_atk; base stats/level contributions from that native sum remain open.",
+    "preset": "The same existing solo preset player_damage scalar multiplies modeled magic base and rounds to int, minimum1. Native getter itself has no preset scalar.",
+    "healing_staff": "Seven Healing Staff variants have negative -5 weapon extraMagicAtk and castMagic Healing..Healing6(raw10008..10013). They stay on physical fallback attacks; healing cast magnitude/target/branch remains open. Healing7(raw10014) has no raw weapon using it.",
+    "magic_flag": "Raw _magic=true on five IronFists including base Iron Fist with extraMagicAtk0. Godot routes only positive raw extraMagicAtk, so base IronFist remains physical.",
+    "auto_equip": "Remake weapon selection score compares physical minimum damage against positive magic attack instead of only physical minimum, so bows/staves/cannons with zero physical minimum can be equipped. This is a QoL heuristic.",
+    "ranged_projectile": "Attack still uses existing remake melee arc/visual; arrow/projectile travel, ammo consumption, raw energy5 shots, elemental effects and castMagic are not modeled in v0.16."
+  },
+  "summary": {
+    "raw_weapons": 202,
+    "extra_magic_atk_nonzero": 24,
+    "offensive_positive": 17,
+    "offensive_raw_sum": 2087,
+    "healing_staff_negative": 7,
+    "healing_raw_value": -5,
+    "raw_magic_flag_true": 5,
+    "worn_bonus_rows": 138,
+    "worn_bonus_sum": 758,
+    "worn_slot_counts": {
+      "armor": 14,
+      "hat": 78,
+      "ring": 16,
+      "shield": 30
+    },
+    "worn_slot_sums": {
+      "armor": 59,
+      "hat": 376,
+      "ring": 204,
+      "shield": 119
+    },
+    "offensive_zero_physical_min": 12
+  },
+  "offensive": {
+    "306_WeakBow": {
+      "name": "Weak Bow",
+      "icon": "res://assets/extracted/sprites/Tools-CheapBow @1554.png",
+      "extra_magic_atk_raw": 5,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.6499999761581421,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 5.0
+    },
+    "308_Bow": {
+      "name": "Bow",
+      "icon": "res://assets/extracted/sprites/Tools-NormalBow @1560.png",
+      "extra_magic_atk_raw": 11,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.6499999761581421,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 11.0
+    },
+    "309_SteelBow": {
+      "name": "Steel Bow",
+      "icon": "res://assets/extracted/sprites/Tools-FineSteelBow @1558.png",
+      "extra_magic_atk_raw": 56,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 1.9500000476837158,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 56.0
+    },
+    "310_FireBow": {
+      "name": "Fira Bow",
+      "icon": "res://assets/extracted/sprites/Tools-FieryBow @1557.png",
+      "extra_magic_atk_raw": 18,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.6499999761581421,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 18.0
+    },
+    "311_JadeBow": {
+      "name": "Jade Bow",
+      "icon": "res://assets/extracted/sprites/Tools-Poison1Bow @1561.png",
+      "extra_magic_atk_raw": 264,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 264.0
+    },
+    "312_MagmaBow": {
+      "name": "Magmum Bow",
+      "icon": "res://assets/extracted/sprites/Tools-VolcanicBow @1562.png",
+      "extra_magic_atk_raw": 59,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.699999988079071,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 59.0
+    },
+    "313_IcyBow": {
+      "name": "Icy Bow",
+      "icon": "res://assets/extracted/sprites/Tools-IcyBow @1559.png",
+      "extra_magic_atk_raw": 69,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 1.7999999523162842,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 5,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 69.0
+    },
+    "315_GreenGun": {
+      "name": "Green Laser Gun",
+      "icon": "res://assets/extracted/sprites/Tools-Gun05 @1566.png",
+      "extra_magic_atk_raw": 5,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.75,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 5.0
+    },
+    "316_BlueGun": {
+      "name": "Blue Laser Gun",
+      "icon": "res://assets/extracted/sprites/Tools-Gun06 @1567.png",
+      "extra_magic_atk_raw": 10,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 0.75,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 10.0
+    },
+    "404_RubyStaff2": {
+      "name": "Ruby Staff II",
+      "icon": "res://assets/extracted/sprites/Equipment-StaffC0 @1438.png",
+      "extra_magic_atk_raw": 60,
+      "min_damage_raw": 5,
+      "max_damage_raw": 5,
+      "weapon_speed_raw": 1.0,
+      "mp_use_raw": 6,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 60.0
+    },
+    "448_IronFist2": {
+      "name": "Iron Fist2",
+      "icon": "res://assets/extracted/sprites/Tools-IronFist2 @1682.png",
+      "extra_magic_atk_raw": 42,
+      "min_damage_raw": 3,
+      "max_damage_raw": 3,
+      "weapon_speed_raw": 0.550000011920929,
+      "mp_use_raw": 2,
+      "magic_flag_raw": true,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 42.0
+    },
+    "449_IronFist3": {
+      "name": "Iron Fist3",
+      "icon": "res://assets/extracted/sprites/Tools-IronFist3 @1683.png",
+      "extra_magic_atk_raw": 98,
+      "min_damage_raw": 3,
+      "max_damage_raw": 3,
+      "weapon_speed_raw": 0.550000011920929,
+      "mp_use_raw": 3,
+      "magic_flag_raw": true,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 98.0
+    },
+    "450_IronFist4": {
+      "name": "Iron Fist4",
+      "icon": "res://assets/extracted/sprites/Tools-IronFist4 @1684.png",
+      "extra_magic_atk_raw": 192,
+      "min_damage_raw": 3,
+      "max_damage_raw": 3,
+      "weapon_speed_raw": 0.550000011920929,
+      "mp_use_raw": 5,
+      "magic_flag_raw": true,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 192.0
+    },
+    "567_DevilCannon": {
+      "name": "Devil Cannon",
+      "icon": "res://assets/extracted/sprites/DevilCannon @686.png",
+      "extra_magic_atk_raw": 250,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 2.0,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 250.0
+    },
+    "570_DevilCannon2": {
+      "name": "Devil Cannon2",
+      "icon": "res://assets/extracted/sprites/DevilCannon2 @623.png",
+      "extra_magic_atk_raw": 325,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 2.0,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 325.0
+    },
+    "571_DevilCannon3": {
+      "name": "Devil Cannon3",
+      "icon": "res://assets/extracted/sprites/DevilCannon3 @763.png",
+      "extra_magic_atk_raw": 400,
+      "min_damage_raw": 0,
+      "max_damage_raw": 0,
+      "weapon_speed_raw": 2.0,
+      "mp_use_raw": 0,
+      "magic_flag_raw": false,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 400.0
+    },
+    "653_IronFist5": {
+      "name": "Iron Fist5",
+      "icon": "res://assets/extracted/sprites/IronFist5 @715.png",
+      "extra_magic_atk_raw": 223,
+      "min_damage_raw": 3,
+      "max_damage_raw": 3,
+      "weapon_speed_raw": 0.550000011920929,
+      "mp_use_raw": 5,
+      "magic_flag_raw": true,
+      "energy_raw": 0,
+      "cast_magic_raw": 0,
+      "modeled_channel": "magic",
+      "weapon_score_raw": 223.0
+    }
+  },
+  "healing_staff": {
+    "352_HealingStaff": {
+      "name": "Healing Staff",
+      "icon": "res://assets/extracted/sprites/Equipment-Staff6 @1430.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 1,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10008,
+      "cast_magic_name": "Healing",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "354_HealingStaff2": {
+      "name": "Healing Staff II",
+      "icon": "res://assets/extracted/sprites/Equipment-Staff1 @1432.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 2,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10009,
+      "cast_magic_name": "Healing2",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "355_HealingStaff3": {
+      "name": "Healing Staff III",
+      "icon": "res://assets/extracted/sprites/Equipment-Staff5 @1434.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 2,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10010,
+      "cast_magic_name": "Healing3",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "366_HealingStaff4": {
+      "name": "Healing Staff IV",
+      "icon": "res://assets/extracted/sprites/Equipment-StaffB1 @1437.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 3,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10011,
+      "cast_magic_name": "Healing4",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "554_HealingStaff5": {
+      "name": "Healing Staff5",
+      "icon": "res://assets/extracted/sprites/Equipment-Staff10 @1433.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 3,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10012,
+      "cast_magic_name": "Healing5",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "688_HealingStaff6": {
+      "name": "Healing Staff",
+      "icon": "res://assets/extracted/sprites/Healing6 @649.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 4,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10013,
+      "cast_magic_name": "Healing6",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    },
+    "693_HealingStaff6CNY": {
+      "name": "Healing Staff6CNY",
+      "icon": "res://assets/extracted/sprites/CNYHealingStaff6 @752.png",
+      "extra_magic_atk_raw": -5,
+      "min_damage_raw": 2,
+      "max_damage_raw": 2,
+      "weapon_speed_raw": 3.0,
+      "mp_use_raw": 3,
+      "magic_flag_raw": false,
+      "cast_magic_raw": 10013,
+      "cast_magic_name": "Healing6",
+      "death_effect_raw": 10008,
+      "modeled_channel": "physical_fallback_cast_not_modeled"
+    }
+  },
+  "worn_magic_bonus": {
+    "146_JellyArmor": {
+      "name": "Jelly Armor",
+      "slot": "armor",
+      "extra_magic_atk_raw": 1
+    },
+    "222_ChuHat": {
+      "name": "Chuu Hat",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "240_ShatterSoulRing": {
+      "name": "Ring of Shattered Souls",
+      "slot": "ring",
+      "extra_magic_atk_raw": 14
+    },
+    "259_XHelm": {
+      "name": "X Wings",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "264_WitchHelm": {
+      "name": "Witch Helmet",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "347_BoarMask": {
+      "name": "Boar Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "360_DamMask001": {
+      "name": "Robo Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "361_DamMask002": {
+      "name": "Robo Mask II",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "362_DamMask003": {
+      "name": "Robo Mask III",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "363_DamMask004": {
+      "name": "Robo Mask IV",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "364_DamMask005": {
+      "name": "Robo Mask Z",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "370_LightBarHelm": {
+      "name": "Witch Helmet II",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "377_ShatterSoulRing2": {
+      "name": "Ring of Shattered Souls II",
+      "slot": "ring",
+      "extra_magic_atk_raw": 18
+    },
+    "403_ShatterSoulRing3": {
+      "name": "Ring of Shattered Souls III",
+      "slot": "ring",
+      "extra_magic_atk_raw": 23
+    },
+    "412_DamMask006": {
+      "name": "Robo Mask ZX",
+      "slot": "hat",
+      "extra_magic_atk_raw": 8
+    },
+    "417_MoonHat2": {
+      "name": "Moon Hat II",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "422_LanternShield": {
+      "name": "Lantern Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "423_LanternShield2": {
+      "name": "Lantern Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "424_LanternShield3": {
+      "name": "Lantern Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 4
+    },
+    "429_ShatterSoulRing4": {
+      "name": "Ring of Shattered Souls IV",
+      "slot": "ring",
+      "extra_magic_atk_raw": 28
+    },
+    "433_RingOfMAttack1": {
+      "name": "Ring Of MAttack1",
+      "slot": "ring",
+      "extra_magic_atk_raw": 8
+    },
+    "434_RingOfMAttack2": {
+      "name": "Ring Of MAttack2",
+      "slot": "ring",
+      "extra_magic_atk_raw": 16
+    },
+    "435_RingOfMAttack3": {
+      "name": "Ring Of MAttack3",
+      "slot": "ring",
+      "extra_magic_atk_raw": 24
+    },
+    "460_SnowmanHat2": {
+      "name": "Snowman Hat2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "478_GhostDress": {
+      "name": "Ghost Dress",
+      "slot": "armor",
+      "extra_magic_atk_raw": 2
+    },
+    "479_GhostHelmet": {
+      "name": "Ghost Helmet",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "483_HalloMask4": {
+      "name": "Hallo Mask4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 6
+    },
+    "486_HalloMask7": {
+      "name": "Hallo Mask7",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "494_HalloweenPumpkinHat": {
+      "name": "Halloween Pumpkin Hat",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "501_ModinaDress": {
+      "name": "Modina Dress",
+      "slot": "armor",
+      "extra_magic_atk_raw": 2
+    },
+    "502_ModinaShield": {
+      "name": "Modina Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 5
+    },
+    "512_JackoLantern": {
+      "name": "Jacko Lantern",
+      "slot": "shield",
+      "extra_magic_atk_raw": 1
+    },
+    "516_SantaBag": {
+      "name": "Santa Bag",
+      "slot": "shield",
+      "extra_magic_atk_raw": 1
+    },
+    "528_DamMask007": {
+      "name": "Robo Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "538_BunnyEars": {
+      "name": "Bunny Ears",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "539_BunnyEars 1": {
+      "name": "Bunny Ears 1",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "541_BunnyEars 3": {
+      "name": "Bunny Ears 3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "549_NightmareHelm": {
+      "name": "Nightmare Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "549_NightmareHelm2": {
+      "name": "Nightmare Helm2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "549_NightmareHelm3": {
+      "name": "Nightmare Helm3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "550_NightmareArmor": {
+      "name": "Nightmare Armor",
+      "slot": "armor",
+      "extra_magic_atk_raw": 2
+    },
+    "558_ShatterSoulRing5": {
+      "name": "Shatter Soul Ring5",
+      "slot": "ring",
+      "extra_magic_atk_raw": 32
+    },
+    "573_2022Lantern": {
+      "name": "2022Lantern",
+      "slot": "shield",
+      "extra_magic_atk_raw": 4
+    },
+    "574_2022LanternB": {
+      "name": "2022Lantern B",
+      "slot": "shield",
+      "extra_magic_atk_raw": 4
+    },
+    "575_2022LanternC": {
+      "name": "2022Lantern C",
+      "slot": "shield",
+      "extra_magic_atk_raw": 5
+    },
+    "586_2022LanternD": {
+      "name": "2022Lantern D",
+      "slot": "shield",
+      "extra_magic_atk_raw": 5
+    },
+    "587_2022LanternE": {
+      "name": "2022Lantern E",
+      "slot": "shield",
+      "extra_magic_atk_raw": 5
+    },
+    "591_KillerHood": {
+      "name": "Killer Hood",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "607_ChocolateMask": {
+      "name": "Chocolate Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "610_ModinaDress2": {
+      "name": "Modina Dress2",
+      "slot": "armor",
+      "extra_magic_atk_raw": 4
+    },
+    "612_GhostDress2": {
+      "name": "Ghost Dress2",
+      "slot": "armor",
+      "extra_magic_atk_raw": 3
+    },
+    "615_LavaHelmet": {
+      "name": "Lava Helmet",
+      "slot": "hat",
+      "extra_magic_atk_raw": 9
+    },
+    "616_CloudArmor": {
+      "name": "Cloud Armor",
+      "slot": "armor",
+      "extra_magic_atk_raw": 1
+    },
+    "617_MooncakeShield": {
+      "name": "Mooncake Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 2
+    },
+    "618_LanternShield23": {
+      "name": "Lantern Shield23",
+      "slot": "shield",
+      "extra_magic_atk_raw": 4
+    },
+    "624_PumpkinHelm23": {
+      "name": "Pumpkin Helm23",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "632_XmasAlien": {
+      "name": "Xmas Alien",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "640_BuddaHelm": {
+      "name": "Budda Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "641_NuggetHelm": {
+      "name": "Nugget Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "641_NuggetHelmL": {
+      "name": "Nugget Helm L",
+      "slot": "hat",
+      "extra_magic_atk_raw": 6
+    },
+    "641_NuggetHelmM": {
+      "name": "Nugget Helm M",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "642_GreenDragonHelm": {
+      "name": "Green Dragon Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "644_FirecrackerShield": {
+      "name": "Firecracker Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "660_CarrotShield": {
+      "name": "Carrot Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "661_AngMask": {
+      "name": "Ang Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "661_AngMask2": {
+      "name": "Ang Mask2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 6
+    },
+    "661_CuteMask": {
+      "name": "Cute Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "661_CuteMask2": {
+      "name": "Cute Mask2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 8
+    },
+    "661_NerdMask": {
+      "name": "Nerd Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "661_NerdMask2": {
+      "name": "Nerd Mask2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 6
+    },
+    "662_SummerDuckII": {
+      "name": "Summer Duck II",
+      "slot": "armor",
+      "extra_magic_atk_raw": 10
+    },
+    "662_SummerGoogle": {
+      "name": "Summer Google",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "662_SummerGoogle2": {
+      "name": "Summer Google2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "662_SummerGoogle3": {
+      "name": "Summer Google3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "662_SummerGoogle4": {
+      "name": "Summer Google4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "662_SummerGoogle5": {
+      "name": "Summer Google5",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "662_SummerGoogle6": {
+      "name": "Summer Google6",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "662_SummerLifeSaver": {
+      "name": "Summer Life Saver",
+      "slot": "shield",
+      "extra_magic_atk_raw": 5
+    },
+    "662_SummerLifeSaver2": {
+      "name": "Summer Life Saver2",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "662_SummerLifeSaver3": {
+      "name": "Summer Life Saver3",
+      "slot": "shield",
+      "extra_magic_atk_raw": 2
+    },
+    "662_SummerLifeSaver4": {
+      "name": "Summer Life Saver4",
+      "slot": "shield",
+      "extra_magic_atk_raw": 1
+    },
+    "662_SummerMelon": {
+      "name": "Summer Melon",
+      "slot": "shield",
+      "extra_magic_atk_raw": 1
+    },
+    "662_SummerPineappleHelm": {
+      "name": "Summer Pineapple Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "662_SummerPineappleHelm2": {
+      "name": "Summer Pineapple Helm2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "662_SummerUmbrella": {
+      "name": "Summer Umbrella",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "665_MoonStaff": {
+      "name": "Moon Staff",
+      "slot": "shield",
+      "extra_magic_atk_raw": 14
+    },
+    "666_MoonRing": {
+      "name": "Moon Ring",
+      "slot": "ring",
+      "extra_magic_atk_raw": 5
+    },
+    "671_WitchHat": {
+      "name": "Witch Hat",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "671_WitchHat2": {
+      "name": "Witch Hat2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "674_NightmareArmor2": {
+      "name": "Nightmare Armor2",
+      "slot": "armor",
+      "extra_magic_atk_raw": 3
+    },
+    "675_ModinaDress3": {
+      "name": "Modina Dress3",
+      "slot": "armor",
+      "extra_magic_atk_raw": 8
+    },
+    "680_xmasBearHelm": {
+      "name": "xmas Bear Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "682_JordonRing": {
+      "name": "Jordon Ring",
+      "slot": "ring",
+      "extra_magic_atk_raw": 3
+    },
+    "683_CNYGoldFace": {
+      "name": "CNYGold Face",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "683_CNYGoldHelm": {
+      "name": "CNYGold Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "683_CNYGoldHelm2": {
+      "name": "CNYGold Helm2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "683_CNYGoldHelm3": {
+      "name": "CNYGold Helm3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "684_CNYSnakeDress": {
+      "name": "CNYSnake Dress",
+      "slot": "armor",
+      "extra_magic_atk_raw": 7
+    },
+    "686_CnySnakeShield": {
+      "name": "Cny Snake Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "687_AngMask3": {
+      "name": "Ang Mask3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 8
+    },
+    "687_BunnyRingNerd": {
+      "name": "Bunny Ring Nerd",
+      "slot": "ring",
+      "extra_magic_atk_raw": 5
+    },
+    "687_CuteMask3": {
+      "name": "Cute Mask3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "687_NerdMask3": {
+      "name": "Nerd Mask3",
+      "slot": "hat",
+      "extra_magic_atk_raw": 8
+    },
+    "688_DamMask008": {
+      "name": "Robo Mask",
+      "slot": "hat",
+      "extra_magic_atk_raw": 12
+    },
+    "688_GhostDress3": {
+      "name": "Ghost Dress3",
+      "slot": "armor",
+      "extra_magic_atk_raw": 5
+    },
+    "688_MarakaFace": {
+      "name": "Maraka Face",
+      "slot": "shield",
+      "extra_magic_atk_raw": 2
+    },
+    "688_MarakaRing": {
+      "name": "Maraka Ring",
+      "slot": "ring",
+      "extra_magic_atk_raw": 6
+    },
+    "688_MarakaShield": {
+      "name": "Maraka Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 3
+    },
+    "688_ModinaDress4": {
+      "name": "Modina Dress4",
+      "slot": "armor",
+      "extra_magic_atk_raw": 10
+    },
+    "688_NightmareHelm4": {
+      "name": "Nightmare Helm4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 6
+    },
+    "688_SkullDress5": {
+      "name": "Skull Dress",
+      "slot": "armor",
+      "extra_magic_atk_raw": 1
+    },
+    "689_MoonHelm": {
+      "name": "Moon Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "689_MoonchantHelm": {
+      "name": "Moonchant Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "689_MoonchantShiled": {
+      "name": "Moonchant Shiled",
+      "slot": "shield",
+      "extra_magic_atk_raw": 9
+    },
+    "690_Corruption": {
+      "name": "Corruption",
+      "slot": "ring",
+      "extra_magic_atk_raw": 3
+    },
+    "690_DevilCrown": {
+      "name": "Devil Crown",
+      "slot": "hat",
+      "extra_magic_atk_raw": 3
+    },
+    "690_DevilCrown2": {
+      "name": "Devil Crown2",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    },
+    "690_DevilDoor": {
+      "name": "Devil Door",
+      "slot": "ring",
+      "extra_magic_atk_raw": 9
+    },
+    "690_PumpkinHelm25": {
+      "name": "Pumpkin Helm25",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "690_PumpkinHelm25B": {
+      "name": "Pumpkin Helm25B",
+      "slot": "hat",
+      "extra_magic_atk_raw": 11
+    },
+    "693_CybrusRing": {
+      "name": "Cybrus Ring",
+      "slot": "ring",
+      "extra_magic_atk_raw": 9
+    },
+    "693_HorseBlack": {
+      "name": "Horse Black",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "693_HorseBlue": {
+      "name": "Horse Blue",
+      "slot": "hat",
+      "extra_magic_atk_raw": 10
+    },
+    "693_HorseBrown": {
+      "name": "Horse Brown",
+      "slot": "hat",
+      "extra_magic_atk_raw": 1
+    },
+    "693_ModinaHeart": {
+      "name": "Modina Heart",
+      "slot": "shield",
+      "extra_magic_atk_raw": 14
+    },
+    "694_AngryMask4": {
+      "name": "Angry Mask4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 13
+    },
+    "694_CarrotRing": {
+      "name": "Carrot Ring",
+      "slot": "ring",
+      "extra_magic_atk_raw": 1
+    },
+    "694_GiftEggShield": {
+      "name": "Gift Egg Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 4
+    },
+    "694_HappyEggShield": {
+      "name": "Happy Egg Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 2
+    },
+    "694_MutateMask4": {
+      "name": "Mutate Mask4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 8
+    },
+    "694_NerdMask4": {
+      "name": "Nerd Mask4",
+      "slot": "hat",
+      "extra_magic_atk_raw": 9
+    },
+    "694_RabbitHelm": {
+      "name": "Rabbit Helm",
+      "slot": "hat",
+      "extra_magic_atk_raw": 2
+    },
+    "694_RainbowEggShield": {
+      "name": "Rainbow Egg Shield",
+      "slot": "shield",
+      "extra_magic_atk_raw": 1
+    },
+    "91_SoliderHelmet": {
+      "name": "Soldier Helmet",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "95_TrooperHelm": {
+      "name": "Trooper Pro",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "96_TheFly": {
+      "name": "The Fly",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "97_DarkKnight": {
+      "name": "Dark Knight",
+      "slot": "hat",
+      "extra_magic_atk_raw": 5
+    },
+    "99_Thors": {
+      "name": "Thors",
+      "slot": "hat",
+      "extra_magic_atk_raw": 4
+    }
+  }
+}

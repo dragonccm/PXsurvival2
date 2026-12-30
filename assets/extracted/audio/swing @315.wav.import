@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://3ml8jamspjm"
+path="res://.godot/imported/swing @315.wav-d229679146f8c4a7e50c72a95aebf9aa.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/swing @315.wav"
+dest_files=["res://.godot/imported/swing @315.wav-d229679146f8c4a7e50c72a95aebf9aa.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

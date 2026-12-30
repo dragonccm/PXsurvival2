@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "source": {
+    "dump": "ps2_research/il2cpp_dump/dump.cs",
+    "enum": "JFKMPOPGILI TypeDefIndex413 lines88263-88271",
+    "item_fields": {
+      "giveStatus": {
+        "line": 83652,
+        "declaration": "public bool giveStatus; // 0x1D4"
+      },
+      "removeStatus": {
+        "line": 83653,
+        "declaration": "public bool removeStatus; // 0x1D5"
+      },
+      "statusEffect": {
+        "line": 83654,
+        "declaration": "public JFKMPOPGILI statusEffect; // 0x1D8"
+      },
+      "statusEffectDuration": {
+        "line": 83655,
+        "declaration": "public float statusEffectDuration; // 0x1DC"
+      }
+    },
+    "items": "data/ps2/items_full.json1003 rows; runtime_items_original.json cross-check"
+  },
+  "native_enum": {
+    "None": 0,
+    "Poison": 1,
+    "Fatigue": 2,
+    "ManaBreak": 3
+  },
+  "statuses": {
+    "1": {
+      "name": "Poison",
+      "native_value": 1,
+      "immunity_ring_property": "PoisonImmune",
+      "immunity_code": 5,
+      "remedies": [
+        "50_Antidot"
+      ],
+      "modeled_effect": "drain_hp_periodic",
+      "tick_interval_seconds": 1.0,
+      "tick_amount": 1,
+      "lethal": false,
+      "source_bridge": "collect_pickup original90_PoisonIvy, duration6s"
+    },
+    "2": {
+      "name": "Fatigue",
+      "native_value": 2,
+      "immunity_ring_property": "FatigueImmue",
+      "immunity_code": 6,
+      "remedies": [
+        "51_FatiguePotion"
+      ],
+      "modeled_effect": "block_periodic_stamina_regen",
+      "tick_interval_seconds": 0.0,
+      "tick_amount": 0,
+      "lethal": false,
+      "source_bridge": "on_player_dash leaving exactly0 stamina, duration8s; direct restore API and town heal remain separate"
+    },
+    "3": {
+      "name": "ManaBreak",
+      "native_value": 3,
+      "immunity_ring_property": "",
+      "immunity_code": -1,
+      "remedies": [],
+      "modeled_effect": "drain_mp_periodic",
+      "tick_interval_seconds": 1.0,
+      "tick_amount": 1,
+      "lethal": false,
+      "source_bridge": "generic apply_status API only; no original item giveStatus, no remedy raw, no remake enemy projectile applies it yet"
+    }
+  },
+  "remedies": {
+    "50_Antidot": {
+      "name": "Antidote",
+      "desc": "Cleanse poison",
+      "icon": "res://assets/extracted/sprites/Resources-PotionGreen @1318.png",
+      "native_class": "Food",
+      "native_type": 6,
+      "remove_status_raw": true,
+      "status_effect_raw": 1,
+      "removes": [
+        "Poison"
+      ],
+      "native_label": "Poison",
+      "status_effect_duration_raw": 0.0,
+      "heal_raw": 0,
+      "energy_raw": 0,
+      "stack_size": 99
+    },
+    "51_FatiguePotion": {
+      "name": "Fatigue Potion",
+      "desc": "Recover from fatigue",
+      "icon": "res://assets/extracted/sprites/Resources-PotionOrange @1319.png",
+      "native_class": "Food",
+      "native_type": 6,
+      "remove_status_raw": true,
+      "status_effect_raw": 2,
+      "removes": [
+        "Fatigue"
+      ],
+      "native_label": "Fatigue",
+      "status_effect_duration_raw": 0.0,
+      "heal_raw": 0,
+      "energy_raw": 0,
+      "stack_size": 99
+    }
+  },
+  "summary": {
+    "items": 1003,
+    "give_status_true": 0,
+    "remove_status_true": 2,
+    "status_effect_duration_nonzero": 0,
+    "statuses_in_enum": 4,
+    "remedies": {
+      "50_Antidot": "Poison",
+      "51_FatiguePotion": "Fatigue"
+    },
+    "ring_immune_flags": {
+      "PoisonImmune": 6,
+      "FatigueImmue": 5
+    }
+  },
+  "bridge": {
+    "amounts_durations_sources_are_remake_bridge": true,
+    "poison_ivy_item": "90_PoisonIvy",
+    "poison_ivy_duration": 6.0,
+    "dash_fatigue_duration": 8.0,
+    "poison_tick": "Every1s active: hp=max(1,hp-1); nonlethal solo bridge, HP regeneration may still apply.",
+    "mana_break_tick": "Every1s active: mp=max(0,mp-1); generic API/model only, no native source decoded.",
+    "fatigue_effect": "While timer>0 ordinary five-second pulse skips only generic stamina+1; direct restore_stamina, dash spending and town service unchanged.",
+    "immunity": "PoisonImmue/FatigueImmue ring flags from v0.13 reject apply_status for matching original enum code.",
+    "reapplication": "max(existing,duration), existing periodic accumulator retained.",
+    "remedies": "V uses original50_Antidot only if Poison active; B uses original51_FatiguePotion only if Fatigue active; only matching active timer is removed and one inventory count consumed. Keys are remake input convenience.",
+    "mana_break": "Enum member retained and generic API drains MP; no raw cure or carrier evidence yet."
+  }
+}

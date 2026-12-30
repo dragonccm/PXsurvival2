@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://6b266r84i1ii"
+path="res://.godot/imported/Christmas Verse LOOP WITHOUT MELODY @306.wav-451831c7391f4b908e5fccd49c941270.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/Christmas Verse LOOP WITHOUT MELODY @306.wav"
+dest_files=["res://.godot/imported/Christmas Verse LOOP WITHOUT MELODY @306.wav-451831c7391f4b908e5fccd49c941270.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

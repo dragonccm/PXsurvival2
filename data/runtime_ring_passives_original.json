@@ -1,0 +1,919 @@
+{
+  "schema": 1,
+  "source": {
+    "apk": "PixelSurvivalGame2 1.99969 ARM64",
+    "enum_type": "CLICBINMACM",
+    "typedef_index": 35,
+    "dump": "ps2_research/il2cpp_dump/dump.cs lines7930-7941",
+    "item_field": "ItemAsset.ringProperties field offset0x3D0, dump line83711",
+    "raw_ring_source": "data/ps2/items_full.json type4,67 rows; raw arrays match v0.12 accessory catalog",
+    "status_enum_context": "JFKMPOPGILI TypeDefIndex413: None0, Poison1, Fatigue2, ManaBreak3 is a separate enum; not equal to ring-property codes"
+  },
+  "native_enum": {
+    "None": 0,
+    "CriticalChance": 1,
+    "CriticalDamage": 2,
+    "HPRegen": 3,
+    "MPRegen": 4,
+    "PoisonImmune": 5,
+    "FatigueImmue": 6
+  },
+  "summary": {
+    "rings": 67,
+    "with_properties": 32,
+    "without_properties": 35,
+    "code_counts": {
+      "3": 11,
+      "4": 10,
+      "5": 6,
+      "6": 5
+    },
+    "name_counts": {
+      "HPRegen": 11,
+      "MPRegen": 10,
+      "PoisonImmune": 6,
+      "FatigueImmue": 5
+    },
+    "critical_codes_on_rings": 0,
+    "modeled_hp_regen_rings": 11,
+    "modeled_mp_regen_rings": 10,
+    "recognized_poison_immune_flags": 6,
+    "recognized_fatigue_immune_flags": 5
+  },
+  "bridge": {
+    "pulse_interval_seconds": 5.0,
+    "hp_regen": "Each completed resource pulse: +1 HP per worn HPRegen code when 0<hp<max_hp; clamped to max_hp. Existing generic bridge restores only MP/ST, so this is an additional HP channel.",
+    "mp_regen": "Each completed resource pulse: generic +1 MP when missing, plus +1 additional MP per worn MPRegen code when missing; clamped to max_mp. At MP=max-1 only the actual increase is 1.",
+    "poison_immune": "Native enum meaning recovered; exposed as a worn-ring flag only. Remake has no poison infliction, damage-over-time or resistance carrier yet.",
+    "fatigue_immune": "Native enum meaning recovered (spelled FatigueImmue in metadata); exposed as a worn-ring flag only. Remake Stamina is an explicit bridge and is not identified with native Fatigue status.",
+    "amounts_are_remake_bridge": true,
+    "one_worn_ring": "v0.12 QoL slot policy retains one ring, so at most one property flag set from the original single-code rings is active. No native stacking rule is claimed."
+  },
+  "rings": {
+    "105_SilverRing": {
+      "name": "Silver Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "106_GoldRing": {
+      "name": "Gold Ring",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "107_JadeRing": {
+      "name": "Jade Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "236_SilverRing2": {
+      "name": "Ruby Silver Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "237_GoldRing2": {
+      "name": "Orb Gold Ring",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "238_GoldRing3": {
+      "name": "Skull Gold Ring",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "239_SilverRing3": {
+      "name": "Skull Silver Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "240_ShatterSoulRing": {
+      "name": "Ring of Shattered Souls",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "241_MuscleFireRing": {
+      "name": "Ring of Muscle Fire",
+      "raw_codes": [
+        6
+      ],
+      "property_names": [
+        "FatigueImmue"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": true
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "242_HeartStoneRing": {
+      "name": "Heartstone Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "242_ManaStoneRing": {
+      "name": "Manastone Ring",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "317_ArmorRing": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "318_ArmorRing2": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "319_ArmorRing3": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "320_ArmorRing4": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "375_ManaStoneRing2": {
+      "name": "Manastone Ring II",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "376_HeartStoneRing2": {
+      "name": "Heartstone Ring II",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "377_ShatterSoulRing2": {
+      "name": "Ring of Shattered Souls II",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "378_MuscleFireRing2": {
+      "name": "Ring of Muscle Fire II",
+      "raw_codes": [
+        6
+      ],
+      "property_names": [
+        "FatigueImmue"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": true
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "400_HeartStoneRing3": {
+      "name": "Heartstone Ring III",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "400_ManaStoneRing3": {
+      "name": "Manastone Ring III",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "402_MuscleFireRing3": {
+      "name": "Ring of Muscle Fire III",
+      "raw_codes": [
+        6
+      ],
+      "property_names": [
+        "FatigueImmue"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": true
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "403_ShatterSoulRing3": {
+      "name": "Ring of Shattered Souls III",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "426_HeartStoneRing4": {
+      "name": "Heartstone Ring IV",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "427_ManaStoneRing4": {
+      "name": "Manastone Ring IV",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "428_MuscleFireRing4": {
+      "name": "Ring of Muscle Fire IV",
+      "raw_codes": [
+        6
+      ],
+      "property_names": [
+        "FatigueImmue"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": true
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "429_ShatterSoulRing4": {
+      "name": "Ring of Shattered Souls IV",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "430_RingOfAttack1": {
+      "name": "Ring Of Attack1",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "431_RingOfAttack2": {
+      "name": "Ring Of Attack2",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "432_RingOfAttack3": {
+      "name": "Ring Of Attack3",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "433_RingOfMAttack1": {
+      "name": "Ring Of MAttack1",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "434_RingOfMAttack2": {
+      "name": "Ring Of MAttack2",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "435_RingOfMAttack3": {
+      "name": "Ring Of MAttack3",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "453_ArmorRing5": {
+      "name": "Armor Ring5",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "503_ModinaRing": {
+      "name": "Modina Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "509_ModinaRingMP": {
+      "name": "Modina Ring MP",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "523_ArmorRing6": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "525_JadeRing2": {
+      "name": "Jade Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "533_JadeRing3": {
+      "name": "Jade Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "534_JadeRing4": {
+      "name": "Jade Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "535_JadeRing5": {
+      "name": "Jade Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "536_Fuck": {
+      "name": "Fuck",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "555_HeartStoneRing5": {
+      "name": "Heart Stone Ring5",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "556_ManaStoneRing5": {
+      "name": "Mana Stone Ring5",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "557_MuscleFireRing5": {
+      "name": "Muscle Fire Ring5",
+      "raw_codes": [
+        6
+      ],
+      "property_names": [
+        "FatigueImmue"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": true
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "558_ShatterSoulRing5": {
+      "name": "Shatter Soul Ring5",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "601_ChocolateRing4": {
+      "name": "Chocolate Ring4",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "602_ChocolateRing3": {
+      "name": "Chocolate Ring3",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "603_ChocolateRing2": {
+      "name": "Chocolate Ring2",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "604_ChocolateRing": {
+      "name": "Chocolate Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "625_PumpkinRing": {
+      "name": "Pumpkin Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "649_ArmorRing7": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "662_SummerMangoRing": {
+      "name": "Summer Mango Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "662_SummerMelonRing": {
+      "name": "Summer Melon Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "666_MoonRing": {
+      "name": "Moon Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "676_ChocolateRing5": {
+      "name": "Chocolate Ring5",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "682_JordonRing": {
+      "name": "Jordon Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "687_BunnyRing": {
+      "name": "Bunny Ring",
+      "raw_codes": [
+        5
+      ],
+      "property_names": [
+        "PoisonImmune"
+      ],
+      "native_flags": {
+        "poison_immune": true,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "687_BunnyRingMad": {
+      "name": "Bunny Ring Mad",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "687_BunnyRingNerd": {
+      "name": "Bunny Ring Nerd",
+      "raw_codes": [
+        4
+      ],
+      "property_names": [
+        "MPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 1
+    },
+    "688_MarakaRing": {
+      "name": "Maraka Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "690_Corruption": {
+      "name": "Corruption",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "690_DevilDoor": {
+      "name": "Devil Door",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "693_ArmorRing7En": {
+      "name": "Armor Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "693_CybrusRing": {
+      "name": "Cybrus Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "693_ModinusRing": {
+      "name": "Modinus Ring",
+      "raw_codes": [
+        3
+      ],
+      "property_names": [
+        "HPRegen"
+      ],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 1,
+      "modeled_mp_regen_per_pulse": 0
+    },
+    "694_CarrotRing": {
+      "name": "Carrot Ring",
+      "raw_codes": [],
+      "property_names": [],
+      "native_flags": {
+        "poison_immune": false,
+        "fatigue_immune": false
+      },
+      "modeled_hp_regen_per_pulse": 0,
+      "modeled_mp_regen_per_pulse": 0
+    }
+  }
+}

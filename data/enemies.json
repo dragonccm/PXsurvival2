@@ -1,0 +1,141 @@
+{
+  "slime": {
+    "name": "Slime Xanh",
+    "frames": [
+      "Enemies-slime1.png",
+      "Enemies-slime2.png"
+    ],
+    "hp": 36,
+    "damage": 8,
+    "speed": 82,
+    "xp": 14,
+    "coins": [
+      2,
+      5
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "ffffff",
+    "drop": "19_BlueFlower",
+    "desc": ""
+  },
+  "crab": {
+    "name": "Cua Đỏ",
+    "frames": [
+      "Enemies-crab1.png",
+      "Enemies-crab2.png"
+    ],
+    "hp": 54,
+    "damage": 11,
+    "speed": 96,
+    "xp": 20,
+    "coins": [
+      3,
+      7
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "ffffff",
+    "drop": "304_Apple",
+    "desc": ""
+  },
+  "bee": {
+    "name": "Ong Mật",
+    "frames": [
+      "Enemies-bee1.png",
+      "Enemies-bee2.png"
+    ],
+    "hp": 34,
+    "damage": 10,
+    "speed": 138,
+    "xp": 20,
+    "coins": [
+      3,
+      6
+    ],
+    "scale": 3.2,
+    "flying": true,
+    "tint": "ffffff",
+    "drop": "19_BlueFlower",
+    "desc": ""
+  },
+  "shroom": {
+    "name": "Nấm Độc",
+    "frames": [
+      "Enemies-shroom1.png",
+      "Enemies-shroom2.png"
+    ],
+    "hp": 48,
+    "damage": 12,
+    "speed": 72,
+    "xp": 22,
+    "coins": [
+      3,
+      7
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "e8d7ff",
+    "drop": "19_BlueFlower",
+    "desc": ""
+  },
+  "zombie": {
+    "name": "Thây Ma",
+    "frames": [
+      "Enemies-zombie1.png",
+      "Enemies-zombie2.png"
+    ],
+    "hp": 82,
+    "damage": 15,
+    "speed": 62,
+    "xp": 30,
+    "coins": [
+      5,
+      10
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "ffffff",
+    "drop": "39_Leather",
+    "desc": ""
+  },
+  "ghost": {
+    "name": "Ma Đói",
+    "frames": [
+      "Enemies-ghost1.png",
+      "Enemies-ghost2.png"
+    ],
+    "hp": 62,
+    "damage": 13,
+    "speed": 112,
+    "xp": 28,
+    "coins": [
+      4,
+      9
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "d8f6ff",
+    "drop": "122_Gem",
+    "desc": ""
+  },
+  "boss": {
+    "name": "Ác Thú Cổ Đại",
+    "frames": [
+      "FBCBoss_0.png"
+    ],
+    "hp": 560,
+    "damage": 24,
+    "speed": 80,
+    "xp": 80,
+    "coins": [
+      30,
+      50
+    ],
+    "scale": 3.2,
+    "flying": false,
+    "tint": "ffffff",
+    "drop": "122_Gem",
+    "desc": ""
+  }
+}

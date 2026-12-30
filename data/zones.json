@@ -1,0 +1,449 @@
+[
+  {
+    "id": "town",
+    "source_zone_id": -1,
+    "name_vi": "Thị trấn Pixel",
+    "name_en": "Pixel Town",
+    "kind": "town",
+    "tier": 0,
+    "palette": "grass",
+    "pool": [],
+    "width": 3600,
+    "goal": "none"
+  },
+  {
+    "id": "grasslands",
+    "source_zone_id": 0,
+    "name_vi": "Đồng Cỏ",
+    "name_en": "Grasslands",
+    "kind": "explore",
+    "tier": 1,
+    "palette": "grass",
+    "pool": [
+      "slime",
+      "crab",
+      "bee"
+    ],
+    "width": 3400,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "grasslands_2",
+    "source_zone_id": 1,
+    "name_vi": "Đồng Cỏ",
+    "name_en": "Grasslands",
+    "kind": "explore",
+    "tier": 1,
+    "palette": "grass",
+    "pool": [
+      "slime",
+      "crab",
+      "bee"
+    ],
+    "width": 3600,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "grasslands_3",
+    "source_zone_id": 2,
+    "name_vi": "Đồng Cỏ",
+    "name_en": "Grasslands",
+    "kind": "explore",
+    "tier": 2,
+    "palette": "grass",
+    "pool": [
+      "slime",
+      "crab",
+      "bee",
+      "shroom"
+    ],
+    "width": 3800,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "grassland_arena",
+    "source_zone_id": 3,
+    "name_vi": "Khu Vực Chiến Đấu Đồng Cỏ",
+    "name_en": "Grassland Arena",
+    "kind": "arena",
+    "tier": 1,
+    "palette": "grass",
+    "pool": [
+      "slime",
+      "crab",
+      "bee"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 35.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "survival_grasslands",
+    "source_zone_id": 4,
+    "name_vi": "Người sống sót trên đồng cỏ",
+    "name_en": "Survival Grasslands",
+    "kind": "survival",
+    "tier": 1,
+    "palette": "grass",
+    "pool": [
+      "slime",
+      "crab",
+      "bee",
+      "shroom"
+    ],
+    "width": 1600,
+    "goal": "survive_39",
+    "day_duration": 10.0,
+    "milestone": 10,
+    "days_to_win": 39
+  },
+  {
+    "id": "darklands",
+    "source_zone_id": 5,
+    "name_vi": "Vùng Độc",
+    "name_en": "Darklands",
+    "kind": "explore",
+    "tier": 2,
+    "palette": "swamp",
+    "pool": [
+      "shroom",
+      "zombie",
+      "bee",
+      "crab"
+    ],
+    "width": 3600,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "darklands_arena",
+    "source_zone_id": 6,
+    "name_vi": "Khu Vực Chiến Đấu Vùng Độc",
+    "name_en": "Darklands Arena",
+    "kind": "arena",
+    "tier": 2,
+    "palette": "swamp",
+    "pool": [
+      "shroom",
+      "crab",
+      "zombie",
+      "bee"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 40.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "darklands_2",
+    "source_zone_id": 7,
+    "name_vi": "Vùng Độc",
+    "name_en": "Darklands",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "swamp",
+    "pool": [
+      "zombie",
+      "shroom",
+      "ghost",
+      "bee"
+    ],
+    "width": 3900,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "hell",
+    "source_zone_id": 8,
+    "name_vi": "Địa Ngục",
+    "name_en": "Hell",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "hell",
+    "pool": [
+      "zombie",
+      "ghost",
+      "crab",
+      "bee"
+    ],
+    "width": 3900,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "hell_arena",
+    "source_zone_id": 9,
+    "name_vi": "Khu Vực Chiến Đấu Địa Ngục",
+    "name_en": "Hell Arena",
+    "kind": "arena",
+    "tier": 3,
+    "palette": "hell",
+    "pool": [
+      "zombie",
+      "ghost",
+      "crab",
+      "bee"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 45.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "hell_2",
+    "source_zone_id": 10,
+    "name_vi": "Địa Ngục",
+    "name_en": "Hell",
+    "kind": "explore",
+    "tier": 4,
+    "palette": "hell",
+    "pool": [
+      "ghost",
+      "zombie",
+      "shroom",
+      "bee"
+    ],
+    "width": 4100,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "dream_arena",
+    "source_zone_id": 11,
+    "name_vi": "Khu Vực Chiến Đấu Mộng Ảo",
+    "name_en": "Dream Arena",
+    "kind": "arena",
+    "tier": 3,
+    "palette": "dream",
+    "pool": [
+      "ghost",
+      "bee",
+      "shroom",
+      "zombie"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 45.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "ice_cavern",
+    "source_zone_id": 12,
+    "name_vi": "Iceland",
+    "name_en": "Ice Cavern",
+    "kind": "explore",
+    "tier": 2,
+    "palette": "ice",
+    "pool": [
+      "crab",
+      "bee",
+      "ghost",
+      "zombie"
+    ],
+    "width": 3700,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "ghost_arena",
+    "source_zone_id": 13,
+    "name_vi": "Đấu Trường Ma",
+    "name_en": "Ghost Arena",
+    "kind": "arena",
+    "tier": 4,
+    "palette": "ghost",
+    "pool": [
+      "ghost",
+      "bee",
+      "shroom",
+      "zombie"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 50.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "modina_ruins",
+    "source_zone_id": 14,
+    "name_vi": "Tàn tích Ma Đạo Thư",
+    "name_en": "Modina Ruins",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "ruins",
+    "pool": [
+      "shroom",
+      "zombie",
+      "ghost",
+      "bee"
+    ],
+    "width": 4000,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "nightmare_valley",
+    "source_zone_id": 15,
+    "name_vi": "Thung Lũng Quỷ Mộng Ảo",
+    "name_en": "Nightmare Valley",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "nightmare",
+    "pool": [
+      "ghost",
+      "shroom",
+      "zombie",
+      "bee"
+    ],
+    "width": 4000,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "mushroom_arena",
+    "source_zone_id": 16,
+    "name_vi": "Thung Lũng Nấm",
+    "name_en": "Mushroom Valley",
+    "kind": "arena",
+    "tier": 2,
+    "palette": "mushroom",
+    "pool": [
+      "shroom",
+      "slime",
+      "bee",
+      "crab"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 40.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "forbidden_city",
+    "source_zone_id": 17,
+    "name_vi": "Tử Cấm Thành",
+    "name_en": "Forbidden City",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "forbidden",
+    "pool": [
+      "zombie",
+      "ghost",
+      "shroom",
+      "crab"
+    ],
+    "width": 4000,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "fruit_loop",
+    "source_zone_id": 18,
+    "name_vi": "Núi Trái Cây",
+    "name_en": "Fruit Loop",
+    "kind": "arena",
+    "tier": 2,
+    "palette": "fruit",
+    "pool": [
+      "slime",
+      "crab",
+      "bee",
+      "shroom"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 40.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "snow_valley",
+    "source_zone_id": 19,
+    "name_vi": "Thung lũng tuyết",
+    "name_en": "Snow Valley",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "snow",
+    "pool": [
+      "crab",
+      "zombie",
+      "ghost",
+      "bee"
+    ],
+    "width": 4000,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "makara_tomb",
+    "source_zone_id": 20,
+    "name_vi": "Ngôi Mộ Makara",
+    "name_en": "Tomb of Makara",
+    "kind": "explore",
+    "tier": 4,
+    "palette": "tomb",
+    "pool": [
+      "zombie",
+      "ghost",
+      "shroom",
+      "crab"
+    ],
+    "width": 4300,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  },
+  {
+    "id": "eggcellence",
+    "source_zone_id": 21,
+    "name_vi": "Một bữa tiệc trứng",
+    "name_en": "Eggcellence",
+    "kind": "arena",
+    "tier": 2,
+    "palette": "candy",
+    "pool": [
+      "slime",
+      "bee",
+      "crab",
+      "shroom"
+    ],
+    "width": 1500,
+    "goal": "defeat_boss",
+    "boss_time": 40.0,
+    "wave_interval": 2.4
+  },
+  {
+    "id": "ghost_park",
+    "source_zone_id": 22,
+    "name_vi": "Ảo ảnh ma quái",
+    "name_en": "Ghost Park",
+    "kind": "explore",
+    "tier": 3,
+    "palette": "ghost",
+    "pool": [
+      "ghost",
+      "shroom",
+      "bee",
+      "zombie"
+    ],
+    "width": 3900,
+    "goal": "clear",
+    "kills_for_boss": 8,
+    "boss_time": 55.0
+  }
+]

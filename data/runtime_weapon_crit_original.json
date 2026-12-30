@@ -1,0 +1,1460 @@
+{
+  "schema": 1,
+  "version": "0.25.0",
+  "native_field": {
+    "name": "_weaponCrit",
+    "obfuscated_type": "ObscuredFloat",
+    "offset": "0x31C",
+    "getter": "ItemAsset.get_weaponCrit"
+  },
+  "native_evidence": {
+    "ItemAsset.get_weaponCrit": {
+      "rva": "0x29E81D4",
+      "behavior": "decodes/returns ObscuredFloat at item+0x31C"
+    },
+    "ItemAsset.get_Crit": {
+      "rva": "0x29EC684",
+      "behavior": "reads item type at+0xC8: type0 weapon returns decoded +0x31C; type4 calls predicate then returns default5.0 or0; other types return0. Weapon Crit getter therefore exposes raw weaponCrit, not a newly computed roll."
+    }
+  },
+  "source_sha256": {
+    "items_full": "e03e4c10f329b0687c148623cc3bb8a4e111d79bd6aeb7394827f4c034c6ec67",
+    "runtime_items": "464f7c18eb25ac9e582090ef010463ab921640c94d25dd21bcc5c16aa9271164",
+    "weapon_knockback_routes": "a59cc2cb01fa6aaed6c95d6c56fb8c4703154bc1cd456c841a58ba53829b65dc"
+  },
+  "scope": "raw extraction, native getter evidence and attack eligibility telemetry only; percent-vs-flag-vs-weight, damage multiplier, boss immunity and random consumer not yet recovered",
+  "summary": {
+    "weapons": 202,
+    "histogram": {
+      "0.0": 81,
+      "1.0": 121
+    },
+    "eligible": 121,
+    "not_eligible": 81,
+    "by_attack_route": {
+      "immediate_weapon_swing": {
+        "0.0": 50,
+        "1.0": 121
+      },
+      "linked_ammo_projectile": {
+        "0.0": 31
+      }
+    }
+  },
+  "weapons": {
+    "101_LaserGun": {
+      "name": "Laser Gun",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "102_FireStaff": {
+      "name": "Fire Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "108_RedSaber": {
+      "name": "Red Fluorescent",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "109_Staff": {
+      "name": "Staff Cast",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "112_SwordBase": {
+      "name": "Sword Cast",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "113_IronSwordBase": {
+      "name": "Iron Sword Cast",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "114_CopperSwordBase": {
+      "name": "Copper Sword Cast",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "115_GoldSwordBase": {
+      "name": "Gold Sword Cast",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "120_Plunger2": {
+      "name": "Drain Buster",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "14_PistolSilver": {
+      "name": "Silver Pistol",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "175_CannonGun": {
+      "name": "Crazy Cannon III",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "183_Bazooka": {
+      "name": "WaazooKaa III",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "208_BlueStaff": {
+      "name": "Blue Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "210_GoldStaff": {
+      "name": "Golden Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "212_MagicWand": {
+      "name": "Magic Wand",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "214_HolyStaff": {
+      "name": "Holy Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "231_GreenSaber": {
+      "name": "Green Fluorescent",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "232_PinkSaber": {
+      "name": "Pink Fluorescent",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "252_VolSword": {
+      "name": "Volcan Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "269_Bazooka_T2": {
+      "name": "WaazooKaa I",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "272_CannonGun_T2": {
+      "name": "Crazy Cannon I",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "275_Bazooka_T3": {
+      "name": "WaazooKaa II",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "278_CannonGun_T3": {
+      "name": "Crazy Cannon II",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "286_LongSword": {
+      "name": "Long Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "287_LongSwordGold": {
+      "name": "Golden Long Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "288_LongSwordSapphire": {
+      "name": "Sapphire Long Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "289_LongSwordBlood": {
+      "name": "Blood Long Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "306_WeakBow": {
+      "name": "Weak Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "308_Bow": {
+      "name": "Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "309_SteelBow": {
+      "name": "Steel Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "30_BlueSaber": {
+      "name": "Blue Fluorescent",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "310_FireBow": {
+      "name": "Fira Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "311_JadeBow": {
+      "name": "Jade Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "312_MagmaBow": {
+      "name": "Magmum Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "313_IcyBow": {
+      "name": "Icy Bow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "315_GreenGun": {
+      "name": "Green Laser Gun",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "316_BlueGun": {
+      "name": "Blue Laser Gun",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "31_Pistol": {
+      "name": "Pistol",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "321_VolLongSword": {
+      "name": "Volcan LongSword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "331_RubyStaff": {
+      "name": "Ruby Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "333_SapphireStaff_BOOBY": {
+      "name": "Sapphire Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "344_HallowStaff": {
+      "name": "Hallow Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "352_HealingStaff": {
+      "name": "Healing Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "354_HealingStaff2": {
+      "name": "Healing Staff II",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "355_HealingStaff3": {
+      "name": "Healing Staff III",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "366_HealingStaff4": {
+      "name": "Healing Staff IV",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "374_Torch": {
+      "name": "Torch",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "380_HellSword": {
+      "name": "Hell Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "387_SnowMaker": {
+      "name": "Snow Maker",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "390_CandyStaff": {
+      "name": "Candy Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "395_ColdSword": {
+      "name": "Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "396_ColdSwordBig": {
+      "name": "Heavy Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "397_ColdSword_P1": {
+      "name": "Combo Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "398_ColdSword_P2": {
+      "name": "Refined Combo Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "399_ColdSword_P3": {
+      "name": "Ice Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "404_RubyStaff2": {
+      "name": "Ruby Staff II",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "405_YellowSaber": {
+      "name": "Yellow Fluorescent",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "411_RainbowBlade": {
+      "name": "Rainbow Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "418_MoonBlade1": {
+      "name": "Moon Blade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "419_MoonBlade2": {
+      "name": "Moon Blade II",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "420_MoonBlade3": {
+      "name": "Moon Blade III",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "421_MoonBlade4": {
+      "name": "Moon Blade IV",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "441_Tsurigi": {
+      "name": "Tsurigi",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "442_NinjaStar": {
+      "name": "Ninja Star",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "443_Tsurigi2": {
+      "name": "Tsurigi2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "444_IronFist": {
+      "name": "Iron Fist",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "446_Tsurigi3": {
+      "name": "Tsurigi3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "447_Tsurigi4": {
+      "name": "Tsurigi4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "448_IronFist2": {
+      "name": "Iron Fist2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "449_IronFist3": {
+      "name": "Iron Fist3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "450_IronFist4": {
+      "name": "Iron Fist4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "456_WallHammer": {
+      "name": "Wall Hammer",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "457_CandyStickRed": {
+      "name": "Candy Stick Red",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "458_CandyStickGreen": {
+      "name": "Candy Stick Green",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "459_JingleBell": {
+      "name": "Jingle Bell",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "463_SnowballWeapon": {
+      "name": "Snowball Weapon",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "464_CNYFireCrackerWeapon": {
+      "name": "CNYFire Cracker Weapon",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "46_Gradius": {
+      "name": "Gradius",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "471_CNYFireCrackerWeaponWeak": {
+      "name": "CNYFire Cracker Weapon Weak",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "472_DoubleEdge": {
+      "name": "Double Edge",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "473_DoubleEdge2": {
+      "name": "Double Edge2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "474_DoubleEdge3": {
+      "name": "Double Edge3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "475_DoubleEdge4": {
+      "name": "Double Edge4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "476_SpearSword": {
+      "name": "Spear Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "477_SpearSword2": {
+      "name": "Spear Sword2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "477_SpearSword3": {
+      "name": "Spear Sword3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "487_CandyGiant": {
+      "name": "Candy Giant",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "493_HauntedBell": {
+      "name": "Haunted Bell",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "495_HalloweenSword": {
+      "name": "Halloween Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "497_Modina4": {
+      "name": "Modina4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "498_Modina3": {
+      "name": "Modina3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "499_Modina2": {
+      "name": "Modina2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "500_Modina1": {
+      "name": "Modina1",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "504_Rolva": {
+      "name": "Rolva",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "505_LongLance": {
+      "name": "Long Lance",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "506_LongLance2": {
+      "name": "Long Lance2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "507_LongLance3": {
+      "name": "Long Lance3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "524_MoonBlade5": {
+      "name": "Moon Blade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "530_HellSword2": {
+      "name": "Hell Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "546_NightmareBlade1": {
+      "name": "Nightmare Blade1",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "546_NightmareBlade2": {
+      "name": "Nightmare Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "546_NightmareBlade3": {
+      "name": "Nightmare Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "554_HealingStaff5": {
+      "name": "Healing Staff5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "560_DarkMoon": {
+      "name": "Dark Moon",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "562_VolLongSwordNVM": {
+      "name": "Vol Long Sword NVM",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "567_DevilCannon": {
+      "name": "Devil Cannon",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "570_DevilCannon2": {
+      "name": "Devil Cannon2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "571_DevilCannon3": {
+      "name": "Devil Cannon3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "linked_ammo_projectile"
+    },
+    "576_MoonEclipse": {
+      "name": "Moon Eclipse",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "577_MoonEclipseB": {
+      "name": "Moon Eclipse B",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "578_MoonEclipseC": {
+      "name": "Moon Eclipse C",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "579_MoonEclipseD": {
+      "name": "Moon Eclipse D",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "584_MoonEclipseE": {
+      "name": "Moon Eclipse E",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "588_RedSword": {
+      "name": "Red Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "594_HazardStick": {
+      "name": "Hazard Stick",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "596_EmperSword": {
+      "name": "Emper Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "599_ChocoSword": {
+      "name": "Choco Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "613_Tsurigi5": {
+      "name": "Tsurigi5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "619_MB1": {
+      "name": "MB1",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "620_MB2": {
+      "name": "MB2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "621_MB3": {
+      "name": "MB3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "622_MB4": {
+      "name": "MB4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "623_MB5": {
+      "name": "MB5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "626_Pumpsword": {
+      "name": "Pumpsword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "626_Pumpsword1": {
+      "name": "Pumpsword1",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "626_Pumpsword2": {
+      "name": "Pumpsword2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "626_Pumpsword3": {
+      "name": "Pumpsword3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "628_SnowmanBall": {
+      "name": "Snowman Ball",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "629_XmasTree": {
+      "name": "Xmas Tree",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "629_XmasTree2": {
+      "name": "Xmas Tree2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "629_XmasTree3": {
+      "name": "Xmas Tree3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "629_XmasTree4": {
+      "name": "Xmas Tree4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "638_DragonBlade": {
+      "name": "Dragon Blade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "639_DragonBlade2": {
+      "name": "Dragon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "645_DragonBlade3": {
+      "name": "Dragon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "653_IronFist5": {
+      "name": "Iron Fist5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "654_Carrot": {
+      "name": "Carrot",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "659_CarrotSword": {
+      "name": "Carrot Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerPopCho": {
+      "name": "Summer Pop Cho",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerPopRainbow": {
+      "name": "Summer Pop Rainbow",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerPopRedbean": {
+      "name": "Summer Pop Redbean",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerPopRocket": {
+      "name": "Summer Pop Rocket",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerPopstick": {
+      "name": "Summer Popstick",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "662_SummerWeapon": {
+      "name": "Summer Weapon",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_BloodmoonBlade2": {
+      "name": "Bloodmoon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_Darkmoon2": {
+      "name": "Darkmoon2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_DoubleEdge5": {
+      "name": "Double Edge5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_EvilMoonBlade2": {
+      "name": "Evil Moon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_Hellsword3": {
+      "name": "Hell Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_IcemoonBlade2": {
+      "name": "Icemoon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_LavamoonBlade2": {
+      "name": "Lavamoon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_MagicmoonBlade2": {
+      "name": "Magicmoon Blade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_Modina5": {
+      "name": "Modina5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_NVMBlade2": {
+      "name": "NVMBlade2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_Rainbow2": {
+      "name": "Rainbow Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_SpearSword4": {
+      "name": "Spear Sword4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "663_VolLongSword2": {
+      "name": "Volcan LongSword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "664_MoonFork": {
+      "name": "Moon Fork",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "664_MoonSword24": {
+      "name": "Moon Sword24",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "681_xmasblade": {
+      "name": "xmasblade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "681_xmasbladepart1": {
+      "name": "xmasbladepart1",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "681_xmasbladepart2": {
+      "name": "xmasbladepart2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "681_xmasbladepart3": {
+      "name": "xmasbladepart3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "685_CNYSnakeBlade": {
+      "name": "CNYSnake Blade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "685_CnyCracker": {
+      "name": "Cny Cracker",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "685_CnyCracker2": {
+      "name": "Cny Cracker2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "687_CarrotUp": {
+      "name": "Carrot Up",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "687_CarrotUp2": {
+      "name": "Carrot Up2",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "687_CarrotUp3": {
+      "name": "Carrot Up3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_ColdSword2": {
+      "name": "Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_ColdSword3": {
+      "name": "Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_ColdSwordBig2": {
+      "name": "Heavy Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_ColdSwordBig3": {
+      "name": "Heavy Ice Devil Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_HealingStaff6": {
+      "name": "Healing Staff",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "688_NightmareBlade4": {
+      "name": "Nightmare Blade4",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_BloodmoonBlade3": {
+      "name": "Bloodmoon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_EclipseFang": {
+      "name": "Eclipse Fang",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_EvilMoonBlade3": {
+      "name": "Evil Moon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_GemDagger": {
+      "name": "Gem Dagger",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_IcemoonBlade3": {
+      "name": "Icemoon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_LavamoonBlade3": {
+      "name": "Lavamoon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "689_MagicmoonBlade3": {
+      "name": "Magicmoon Blade3",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "693_CnyHorseBlade": {
+      "name": "Cny Horse Blade",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "693_CnyHorseBladeBlk": {
+      "name": "Cny Horse Blade Blk",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "693_HealingStaff6CNY": {
+      "name": "Healing Staff6CNY",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "694_CarrotUp5": {
+      "name": "Carrot Up5",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "694_RabbitSlayer": {
+      "name": "Rabbit Slayer",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "78_GoldenNight": {
+      "name": "Golden Night",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "79_FireBrand": {
+      "name": "Fire Brand",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "80_BlueNight": {
+      "name": "Blue Night",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "81_Excalibur": {
+      "name": "Excalibur",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "82_PurpleMist": {
+      "name": "Purple Mist",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "83_Plunger": {
+      "name": "Plunger",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "84_KingsMace": {
+      "name": "Kings Mace",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "85_KnightsMantle": {
+      "name": "Knights Mantle",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "86_Unlawful": {
+      "name": "Unlawful",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "87_WoodKing": {
+      "name": "Wood King",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "88_HolyKnight": {
+      "name": "Holy Knight",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "89_FiresDevil": {
+      "name": "Fires Devil",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "90_PoisonIvy": {
+      "name": "Poison Ivy",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "Sword": {
+      "name": "Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 0.0,
+      "crit_enabled_by_raw_positive": false,
+      "attack_route": "immediate_weapon_swing"
+    },
+    "WoodSword": {
+      "name": "Wooden Sword",
+      "native_class": "Weapon",
+      "raw_weapon_crit": 1.0,
+      "crit_enabled_by_raw_positive": true,
+      "attack_route": "immediate_weapon_swing"
+    }
+  }
+}

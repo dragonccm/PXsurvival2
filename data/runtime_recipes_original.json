@@ -1,0 +1,2717 @@
+[
+ {
+  "id": "Craft_Armor_BloodDiamond",
+  "result": "217_BloodDiamondArmro",
+  "qty": 1,
+  "cost": {
+   "117_IronArmor": 1,
+   "172_SilverBar": 35,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 217_BloodDiamondArmro"
+ },
+ {
+  "id": "Craft_Armor_CNYArmorYellow",
+  "result": "393_CNYArmorYellow",
+  "qty": 1,
+  "cost": {
+   "392_CNYArmorRed": 1,
+   "60_LegendaryRoot": 99,
+   "373_EvilBar": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 393_CNYArmorYellow"
+ },
+ {
+  "id": "Craft_Armor_CNYArmorYellow2",
+  "result": "413_CNYArmorYellow2",
+  "qty": 1,
+  "cost": {
+   "393_CNYArmorYellow": 1,
+   "410_DarkStone": 3,
+   "322_DarkMineral": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 413_CNYArmorYellow2"
+ },
+ {
+  "id": "Craft_Armor_CNYArmorYellow3",
+  "result": "609_CNYArmorYellow3",
+  "qty": 1,
+  "cost": {
+   "413_CNYArmorYellow2": 1,
+   "440_WickedBar": 20,
+   "548_NightmareBar": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 609_CNYArmorYellow3"
+ },
+ {
+  "id": "Craft_Armor_ChainMail",
+  "result": "219_ChainMailArmor",
+  "qty": 1,
+  "cost": {
+   "117_IronArmor": 1,
+   "171_IronBar": 35,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 219_ChainMailArmor"
+ },
+ {
+  "id": "Craft_Armor_CopperArmor",
+  "result": "118_CopperArmor",
+  "qty": 1,
+  "cost": {
+   "170_CopperBar": 45,
+   "148_StoneArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 118_CopperArmor"
+ },
+ {
+  "id": "Craft_Armor_DragonDress2",
+  "result": "611_CNYDress2",
+  "qty": 1,
+  "cost": {
+   "470_CNYDress": 1,
+   "440_WickedBar": 15,
+   "410_DarkStone": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 611_CNYDress2"
+ },
+ {
+  "id": "Craft_Armor_GhostDress2",
+  "result": "612_GhostDress2",
+  "qty": 1,
+  "cost": {
+   "478_GhostDress": 1,
+   "373_EvilBar": 99,
+   "322_DarkMineral": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 612_GhostDress2"
+ },
+ {
+  "id": "Craft_Armor_GoldenArmor",
+  "result": "116_GoldenArmor",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 45,
+   "118_CopperArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 116_GoldenArmor"
+ },
+ {
+  "id": "Craft_Armor_GoldenKnight",
+  "result": "218_GoldKnightAmror",
+  "qty": 1,
+  "cost": {
+   "116_GoldenArmor": 1,
+   "173_GoldBar": 35,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 218_GoldKnightAmror"
+ },
+ {
+  "id": "Craft_Armor_HellArmor",
+  "result": "337_HellArmor",
+  "qty": 1,
+  "cost": {
+   "335_BoobyFiire": 99,
+   "60_LegendaryRoot": 99,
+   "55_HeroBug": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 337_HellArmor"
+ },
+ {
+  "id": "Craft_Armor_HellArmor2",
+  "result": "414_HellArmor2",
+  "qty": 1,
+  "cost": {
+   "337_HellArmor": 1,
+   "410_DarkStone": 3,
+   "322_DarkMineral": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 414_HellArmor2"
+ },
+ {
+  "id": "Craft_Armor_HellArmor3",
+  "result": "608_HellArmor3",
+  "qty": 1,
+  "cost": {
+   "414_HellArmor2": 1,
+   "373_EvilBar": 50,
+   "440_WickedBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 608_HellArmor3"
+ },
+ {
+  "id": "Craft_Armor_IronArmor",
+  "result": "117_IronArmor",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 45,
+   "118_CopperArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 117_IronArmor"
+ },
+ {
+  "id": "Craft_Armor_Ivory",
+  "result": "220_IvoryArmor",
+  "qty": 1,
+  "cost": {
+   "219_ChainMailArmor": 1,
+   "66_DarkCrystal": 75,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 220_IvoryArmor"
+ },
+ {
+  "id": "Craft_Armor_Jade",
+  "result": "247_JadeArmor",
+  "qty": 1,
+  "cost": {
+   "220_IvoryArmor": 1,
+   "285_ErbiumBar": 75,
+   "58_ArmorBug": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 247_JadeArmor"
+ },
+ {
+  "id": "Craft_Armor_JellyArmor",
+  "result": "146_JellyArmor",
+  "qty": 1,
+  "cost": {
+   "144_StickyBalls": 50,
+   "145_ToughLeatherArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 146_JellyArmor"
+ },
+ {
+  "id": "Craft_Armor_LeatherArmor",
+  "result": "143_LeatherArmor",
+  "qty": 1,
+  "cost": {
+   "39_Leather": 25,
+   "WoodArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 143_LeatherArmor"
+ },
+ {
+  "id": "Craft_Armor_LinenArmor",
+  "result": "147_LinenArmor",
+  "qty": 1,
+  "cost": {
+   "149_Linen": 75,
+   "145_ToughLeatherArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 147_LinenArmor"
+ },
+ {
+  "id": "Craft_Armor_ModinaDress2",
+  "result": "610_ModinaDress2",
+  "qty": 1,
+  "cost": {
+   "501_ModinaDress": 1,
+   "410_DarkStone": 10,
+   "440_WickedBar": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 610_ModinaDress2"
+ },
+ {
+  "id": "Craft_Armor_NvmArmor",
+  "result": "550_NightmareArmor",
+  "qty": 1,
+  "cost": {
+   "414_HellArmor2": 1,
+   "548_NightmareBar": 50,
+   "553_NightmareHeart": 5
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 550_NightmareArmor"
+ },
+ {
+  "id": "Craft_Armor_Sage",
+  "result": "248_SageArmor",
+  "qty": 1,
+  "cost": {
+   "221_SeerArmor": 1,
+   "285_ErbiumBar": 75,
+   "58_ArmorBug": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 248_SageArmor"
+ },
+ {
+  "id": "Craft_Armor_Sandy",
+  "result": "246_SandyArmor",
+  "qty": 1,
+  "cost": {
+   "220_IvoryArmor": 1,
+   "285_ErbiumBar": 75,
+   "58_ArmorBug": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 246_SandyArmor"
+ },
+ {
+  "id": "Craft_Armor_Scale",
+  "result": "216_ScaleArmor",
+  "qty": 1,
+  "cost": {
+   "147_LinenArmor": 1,
+   "41_Scale": 75,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 216_ScaleArmor"
+ },
+ {
+  "id": "Craft_Armor_Seer",
+  "result": "221_SeerArmor",
+  "qty": 1,
+  "cost": {
+   "146_JellyArmor": 1,
+   "43_Shell": 75,
+   "58_ArmorBug": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 221_SeerArmor"
+ },
+ {
+  "id": "Craft_Armor_SilverArmor",
+  "result": "119_SilverArmor",
+  "qty": 1,
+  "cost": {
+   "172_SilverBar": 45,
+   "118_CopperArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 119_SilverArmor"
+ },
+ {
+  "id": "Craft_Armor_SkullDress2",
+  "result": "564_SkullDress2",
+  "qty": 1,
+  "cost": {
+   "343_SkullDress": 1,
+   "373_EvilBar": 50,
+   "410_DarkStone": 5
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 564_SkullDress2"
+ },
+ {
+  "id": "Craft_Armor_SkullDress3",
+  "result": "565_SkullDress3",
+  "qty": 1,
+  "cost": {
+   "564_SkullDress2": 1,
+   "440_WickedBar": 25,
+   "55_HeroBug": 35
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 565_SkullDress3"
+ },
+ {
+  "id": "Craft_Armor_SkullDress4",
+  "result": "566_SkullDress4",
+  "qty": 1,
+  "cost": {
+   "565_SkullDress3": 1,
+   "548_NightmareBar": 10,
+   "553_NightmareHeart": 2
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 566_SkullDress4"
+ },
+ {
+  "id": "Craft_Armor_SnowmanDress",
+  "result": "461_SnowmanDress",
+  "qty": 1,
+  "cost": {
+   "388_SnowMakerCharges": 99,
+   "63_WaterCrystal": 99,
+   "149_Linen": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 461_SnowmanDress"
+ },
+ {
+  "id": "Craft_Armor_SnowmanDress2",
+  "result": "462_SnowmanDress2",
+  "qty": 1,
+  "cost": {
+   "461_SnowmanDress": 1,
+   "440_WickedBar": 50,
+   "322_DarkMineral": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 462_SnowmanDress2"
+ },
+ {
+  "id": "Craft_Armor_StoneArmor",
+  "result": "148_StoneArmor",
+  "qty": 1,
+  "cost": {
+   "Rock": 50,
+   "WoodArmor": 1,
+   "42_Scarab": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 148_StoneArmor"
+ },
+ {
+  "id": "Craft_Armor_ToughLeatherArmor",
+  "result": "145_ToughLeatherArmor",
+  "qty": 1,
+  "cost": {
+   "150_HardenLeather": 25,
+   "143_LeatherArmor": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 145_ToughLeatherArmor"
+ },
+ {
+  "id": "Craft_Armor_VolArmor",
+  "result": "243_VolcanoArmor",
+  "qty": 1,
+  "cost": {
+   "216_ScaleArmor": 1,
+   "285_ErbiumBar": 75,
+   "58_ArmorBug": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 243_VolcanoArmor"
+ },
+ {
+  "id": "Craft_Armor_WoodenArmor",
+  "result": "WoodArmor",
+  "qty": 1,
+  "cost": {
+   "Wood": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm WoodArmor"
+ },
+ {
+  "id": "Craft_Helm_BadHelm",
+  "result": "223_BatHat",
+  "qty": 1,
+  "cost": {
+   "196_BadManCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 223_BatHat"
+ },
+ {
+  "id": "Craft_Helm_BearHood",
+  "result": "92_BearHood",
+  "qty": 1,
+  "cost": {
+   "194_CavemanCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 92_BearHood"
+ },
+ {
+  "id": "Craft_Helm_BrassHelm",
+  "result": "260_BrassHelm",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 25,
+   "58_ArmorBug": 5,
+   "261_CopperHelm": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 260_BrassHelm"
+ },
+ {
+  "id": "Craft_Helm_ChuHelm",
+  "result": "222_ChuHat",
+  "qty": 1,
+  "cost": {
+   "199_ChuChuCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 222_ChuHat"
+ },
+ {
+  "id": "Craft_Helm_CoolHat",
+  "result": "328_CoolHat",
+  "qty": 1,
+  "cost": {
+   "196_BadManCard": 15,
+   "200_SpiManCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 328_CoolHat"
+ },
+ {
+  "id": "Craft_Helm_CopperHelm",
+  "result": "261_CopperHelm",
+  "qty": 1,
+  "cost": {
+   "170_CopperBar": 25,
+   "58_ArmorBug": 5,
+   "WoodHelmet": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 261_CopperHelm"
+ },
+ {
+  "id": "Craft_Helm_Crown",
+  "result": "100_Crown",
+  "qty": 1,
+  "cost": {
+   "202_DarkKnightCard": 10,
+   "201_SailorCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 100_Crown"
+ },
+ {
+  "id": "Craft_Helm_Dam005Helm",
+  "result": "364_DamMask005",
+  "qty": 1,
+  "cost": {
+   "363_DamMask004": 1,
+   "410_DarkStone": 3,
+   "409_TopazStone": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 364_DamMask005"
+ },
+ {
+  "id": "Craft_Helm_Dam006Helm",
+  "result": "412_DamMask006",
+  "qty": 1,
+  "cost": {
+   "364_DamMask005": 1,
+   "335_BoobyFiire": 99,
+   "373_EvilBar": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 412_DamMask006"
+ },
+ {
+  "id": "Craft_Helm_DarkBarHelm",
+  "result": "372_DarkBarHelm",
+  "qty": 1,
+  "cost": {
+   "367_DarkBar": 65,
+   "265_FearHelm": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 372_DarkBarHelm"
+ },
+ {
+  "id": "Craft_Helm_DarkKnight",
+  "result": "97_DarkKnight",
+  "qty": 1,
+  "cost": {
+   "202_DarkKnightCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 97_DarkKnight"
+ },
+ {
+  "id": "Craft_Helm_Greens",
+  "result": "94_Greens",
+  "qty": 1,
+  "cost": {
+   "194_CavemanCard": 5,
+   "193_BoyCard": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 94_Greens"
+ },
+ {
+  "id": "Craft_Helm_HellBarHelm",
+  "result": "371_HellBarHelm",
+  "qty": 1,
+  "cost": {
+   "369_HellBar": 65,
+   "263_HellHelm": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 371_HellBarHelm"
+ },
+ {
+  "id": "Craft_Helm_LightBarHelm",
+  "result": "370_LightBarHelm",
+  "qty": 1,
+  "cost": {
+   "368_LightBar": 65,
+   "264_WitchHelm": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 370_LightBarHelm"
+ },
+ {
+  "id": "Craft_Helm_NvmHelmet1",
+  "result": "549_NightmareHelm",
+  "qty": 1,
+  "cost": {
+   "369_HellBar": 50,
+   "367_DarkBar": 50,
+   "97_DarkKnight": 1
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 549_NightmareHelm"
+ },
+ {
+  "id": "Craft_Helm_NvmHelmet2",
+  "result": "549_NightmareHelm2",
+  "qty": 1,
+  "cost": {
+   "549_NightmareHelm": 1,
+   "440_WickedBar": 45,
+   "58_ArmorBug": 30
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 549_NightmareHelm2"
+ },
+ {
+  "id": "Craft_Helm_NvmHelmet3",
+  "result": "549_NightmareHelm3",
+  "qty": 1,
+  "cost": {
+   "549_NightmareHelm2": 1,
+   "548_NightmareBar": 30,
+   "553_NightmareHeart": 5
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 549_NightmareHelm3"
+ },
+ {
+  "id": "Craft_Helm_OjHelm",
+  "result": "330_OjHat",
+  "qty": 1,
+  "cost": {
+   "193_BoyCard": 15,
+   "195_SchoolgirlCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 330_OjHat"
+ },
+ {
+  "id": "Craft_Helm_PirateHelm",
+  "result": "224_PirateHat",
+  "qty": 1,
+  "cost": {
+   "197_PirateCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 224_PirateHat"
+ },
+ {
+  "id": "Craft_Helm_PumpHelm",
+  "result": "346_PumpkinHat",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 25,
+   "58_ArmorBug": 5,
+   "172_SilverBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 346_PumpkinHat"
+ },
+ {
+  "id": "Craft_Helm_RomanHat",
+  "result": "327_RomanHat",
+  "qty": 1,
+  "cost": {
+   "198_SoldierCard": 15,
+   "192_TrooperCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 327_RomanHat"
+ },
+ {
+  "id": "Craft_Helm_RoosterHat",
+  "result": "394_RoosterHat",
+  "qty": 1,
+  "cost": {
+   "200_SpiManCard": 25,
+   "202_DarkKnightCard": 25,
+   "201_SailorCard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 394_RoosterHat"
+ },
+ {
+  "id": "Craft_Helm_RoyalMask",
+  "result": "98_RoyalMask",
+  "qty": 1,
+  "cost": {
+   "201_SailorCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 98_RoyalMask"
+ },
+ {
+  "id": "Craft_Helm_Snowman2",
+  "result": "460_SnowmanHat2",
+  "qty": 1,
+  "cost": {
+   "438_SnowmanHat": 1,
+   "440_WickedBar": 25,
+   "388_SnowMakerCharges": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 460_SnowmanHat2"
+ },
+ {
+  "id": "Craft_Helm_SoldierHelm",
+  "result": "91_SoliderHelmet",
+  "qty": 1,
+  "cost": {
+   "198_SoldierCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 91_SoliderHelmet"
+ },
+ {
+  "id": "Craft_Helm_SpiMask",
+  "result": "93_SpiMask",
+  "qty": 1,
+  "cost": {
+   "200_SpiManCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 93_SpiMask"
+ },
+ {
+  "id": "Craft_Helm_StormHelm",
+  "result": "329_StormHat",
+  "qty": 1,
+  "cost": {
+   "197_PirateCard": 15,
+   "199_ChuChuCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 329_StormHat"
+ },
+ {
+  "id": "Craft_Helm_TheFly",
+  "result": "96_TheFly",
+  "qty": 1,
+  "cost": {
+   "195_SchoolgirlCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 96_TheFly"
+ },
+ {
+  "id": "Craft_Helm_Thors",
+  "result": "99_Thors",
+  "qty": 1,
+  "cost": {
+   "193_BoyCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 99_Thors"
+ },
+ {
+  "id": "Craft_Helm_TrooperHelmet",
+  "result": "95_TrooperHelm",
+  "qty": 1,
+  "cost": {
+   "192_TrooperCard": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 95_TrooperHelm"
+ },
+ {
+  "id": "Craft_Helm_WoodenHelm",
+  "result": "WoodHelmet",
+  "qty": 1,
+  "cost": {
+   "128_WoodBoard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm WoodHelmet"
+ },
+ {
+  "id": "Craft_Other_BookZ",
+  "result": "454_TierSpecialBook2",
+  "qty": 1,
+  "cost": {
+   "77_TierSpecialBook": 1,
+   "455_ZPage": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 454_TierSpecialBook2"
+ },
+ {
+  "id": "Craft_Other_DarkMinerialSmall",
+  "result": "323_DarkMineralSmall",
+  "qty": 1,
+  "cost": {
+   "141_Dust": 99,
+   "66_DarkCrystal": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 323_DarkMineralSmall"
+ },
+ {
+  "id": "Craft_Other_DarkStone",
+  "result": "410_DarkStone",
+  "qty": 1,
+  "cost": {
+   "401_EmStone": 3,
+   "407_RubyStone": 3,
+   "408_SapphireStone": 3
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 410_DarkStone"
+ },
+ {
+  "id": "Craft_Other_Gem_BatmanCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "196_BadManCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Other_Gem_BoyCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "193_BoyCard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Other_Gem_CaveCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "194_CavemanCard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Other_Gem_PirateCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "197_PirateCard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Other_Gem_ScoollCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "195_SchoolgirlCard": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Other_Gem_SoldierCard",
+  "result": "122_Gem",
+  "qty": 1,
+  "cost": {
+   "198_SoldierCard": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 122_Gem"
+ },
+ {
+  "id": "Craft_Ring_ArmorRing",
+  "result": "317_ArmorRing",
+  "qty": 1,
+  "cost": {
+   "236_SilverRing2": 1,
+   "171_IronBar": 50,
+   "323_DarkMineralSmall": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 317_ArmorRing"
+ },
+ {
+  "id": "Craft_Ring_ArmorRing2",
+  "result": "318_ArmorRing2",
+  "qty": 1,
+  "cost": {
+   "317_ArmorRing": 1,
+   "285_ErbiumBar": 50,
+   "323_DarkMineralSmall": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 318_ArmorRing2"
+ },
+ {
+  "id": "Craft_Ring_GoldRing",
+  "result": "106_GoldRing",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 5,
+   "170_CopperBar": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 106_GoldRing"
+ },
+ {
+  "id": "Craft_Ring_GoldRing2",
+  "result": "237_GoldRing2",
+  "qty": 1,
+  "cost": {
+   "106_GoldRing": 1,
+   "57_PowerBug": 15,
+   "63_WaterCrystal": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 237_GoldRing2"
+ },
+ {
+  "id": "Craft_Ring_RingOfAttack2",
+  "result": "431_RingOfAttack2",
+  "qty": 1,
+  "cost": {
+   "430_RingOfAttack1": 1,
+   "440_WickedBar": 25,
+   "373_EvilBar": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 431_RingOfAttack2"
+ },
+ {
+  "id": "Craft_Ring_RingOfMAttack2",
+  "result": "434_RingOfMAttack2",
+  "qty": 1,
+  "cost": {
+   "433_RingOfMAttack1": 1,
+   "440_WickedBar": 25,
+   "373_EvilBar": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 434_RingOfMAttack2"
+ },
+ {
+  "id": "Craft_Ring_SilverRing",
+  "result": "105_SilverRing",
+  "qty": 1,
+  "cost": {
+   "172_SilverBar": 5,
+   "170_CopperBar": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 105_SilverRing"
+ },
+ {
+  "id": "Craft_Ring_SilverRing2",
+  "result": "236_SilverRing2",
+  "qty": 1,
+  "cost": {
+   "105_SilverRing": 1,
+   "57_PowerBug": 15,
+   "65_EarthCrystal": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 236_SilverRing2"
+ },
+ {
+  "id": "Craft_Shield_BlueShield",
+  "result": "157_BlueShield",
+  "qty": 1,
+  "cost": {
+   "155_IronShield": 1,
+   "63_WaterCrystal": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 157_BlueShield"
+ },
+ {
+  "id": "Craft_Shield_ConeShield",
+  "result": "593_ConeShield",
+  "qty": 1,
+  "cost": {
+   "162_SkullShield": 1,
+   "323_DarkMineralSmall": 75,
+   "285_ErbiumBar": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 593_ConeShield"
+ },
+ {
+  "id": "Craft_Shield_CopperShield",
+  "result": "152_CopperShield",
+  "qty": 1,
+  "cost": {
+   "Copper": 25,
+   "151_LeatherShield": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 152_CopperShield"
+ },
+ {
+  "id": "Craft_Shield_DarkMoonShield",
+  "result": "561_DarkMoonShield",
+  "qty": 1,
+  "cost": {
+   "526_MoonShield2": 1,
+   "410_DarkStone": 15,
+   "367_DarkBar": 65
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 561_DarkMoonShield"
+ },
+ {
+  "id": "Craft_Shield_DarkShield",
+  "result": "154_DarkShield",
+  "qty": 1,
+  "cost": {
+   "140_WoodenShield": 1,
+   "66_DarkCrystal": 75,
+   "171_IronBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 154_DarkShield"
+ },
+ {
+  "id": "Craft_Shield_EvilShield",
+  "result": "158_EvilShield",
+  "qty": 1,
+  "cost": {
+   "154_DarkShield": 1,
+   "54_StinkBug": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 158_EvilShield"
+ },
+ {
+  "id": "Craft_Shield_FaceGuardCopper",
+  "result": "295_FaceGuardCopper",
+  "qty": 1,
+  "cost": {
+   "294_FaceGuard": 1,
+   "170_CopperBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 295_FaceGuardCopper"
+ },
+ {
+  "id": "Craft_Shield_FaceGuardGold",
+  "result": "296_FaceGuardGold",
+  "qty": 1,
+  "cost": {
+   "295_FaceGuardCopper": 1,
+   "173_GoldBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 296_FaceGuardGold"
+ },
+ {
+  "id": "Craft_Shield_FireyShield",
+  "result": "257_FireyShield",
+  "qty": 1,
+  "cost": {
+   "162_SkullShield": 1,
+   "323_DarkMineralSmall": 75,
+   "285_ErbiumBar": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 257_FireyShield"
+ },
+ {
+  "id": "Craft_Shield_GoldShield",
+  "result": "160_GoldShield",
+  "qty": 1,
+  "cost": {
+   "155_IronShield": 1,
+   "173_GoldBar": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 160_GoldShield"
+ },
+ {
+  "id": "Craft_Shield_HardShield",
+  "result": "153_HardShield",
+  "qty": 1,
+  "cost": {
+   "150_HardenLeather": 10,
+   "Rock": 25,
+   "151_LeatherShield": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 153_HardShield"
+ },
+ {
+  "id": "Craft_Shield_IronShield",
+  "result": "155_IronShield",
+  "qty": 1,
+  "cost": {
+   "153_HardShield": 1,
+   "171_IronBar": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 155_IronShield"
+ },
+ {
+  "id": "Craft_Shield_KnightShield",
+  "result": "156_KnightShield",
+  "qty": 1,
+  "cost": {
+   "154_DarkShield": 1,
+   "56_FireBug": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 156_KnightShield"
+ },
+ {
+  "id": "Craft_Shield_LeatherShield",
+  "result": "151_LeatherShield",
+  "qty": 1,
+  "cost": {
+   "39_Leather": 15,
+   "42_Scarab": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 151_LeatherShield"
+ },
+ {
+  "id": "Craft_Shield_LongSwordShield",
+  "result": "297_LongSwordShield",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 25,
+   "62_StickyBone": 25,
+   "35_Crystal": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 297_LongSwordShield"
+ },
+ {
+  "id": "Craft_Shield_MedShield",
+  "result": "592_MedShield",
+  "qty": 1,
+  "cost": {
+   "159_TankShield": 1,
+   "322_DarkMineral": 50,
+   "373_EvilBar": 50
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 592_MedShield"
+ },
+ {
+  "id": "Craft_Shield_MoonBladeShield",
+  "result": "425_MoonShield",
+  "qty": 1,
+  "cost": {
+   "418_MoonBlade1": 1,
+   "408_SapphireStone": 5,
+   "373_EvilBar": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 425_MoonShield"
+ },
+ {
+  "id": "Craft_Shield_NvmShield",
+  "result": "551_NightmareShield",
+  "qty": 1,
+  "cost": {
+   "156_KnightShield": 1,
+   "66_DarkCrystal": 99,
+   "63_WaterCrystal": 99
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 551_NightmareShield"
+ },
+ {
+  "id": "Craft_Shield_NvmShield2",
+  "result": "551_NightmareShield2",
+  "qty": 1,
+  "cost": {
+   "551_NightmareShield": 1,
+   "440_WickedBar": 15,
+   "373_EvilBar": 50
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 551_NightmareShield2"
+ },
+ {
+  "id": "Craft_Shield_NvmShield3",
+  "result": "551_NightmareShield3",
+  "qty": 1,
+  "cost": {
+   "551_NightmareShield2": 1,
+   "553_NightmareHeart": 3,
+   "548_NightmareBar": 35
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 551_NightmareShield3"
+ },
+ {
+  "id": "Craft_Shield_PhaseShield",
+  "result": "161_PhaseShield",
+  "qty": 1,
+  "cost": {
+   "156_KnightShield": 1,
+   "64_FireCrystal": 99,
+   "65_EarthCrystal": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 161_PhaseShield"
+ },
+ {
+  "id": "Craft_Shield_PotionShield",
+  "result": "267_PotionShield",
+  "qty": 1,
+  "cost": {
+   "21_ManaPotion": 50,
+   "35_Crystal": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 267_PotionShield"
+ },
+ {
+  "id": "Craft_Shield_PotionShieldM",
+  "result": "268_PotionShieldM",
+  "qty": 1,
+  "cost": {
+   "22_ManaPotionMed": 50,
+   "63_WaterCrystal": 10,
+   "267_PotionShield": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 268_PotionShieldM"
+ },
+ {
+  "id": "Craft_Shield_SkullShield",
+  "result": "162_SkullShield",
+  "qty": 1,
+  "cost": {
+   "158_EvilShield": 1,
+   "66_DarkCrystal": 99,
+   "65_EarthCrystal": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 162_SkullShield"
+ },
+ {
+  "id": "Craft_Shield_TankShield",
+  "result": "159_TankShield",
+  "qty": 1,
+  "cost": {
+   "156_KnightShield": 1,
+   "171_IronBar": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 159_TankShield"
+ },
+ {
+  "id": "Craft_Shield_VolLongSwordNVMShield",
+  "result": "563_VolLongSwordNVMShield",
+  "qty": 1,
+  "cost": {
+   "562_VolLongSwordNVM": 1,
+   "553_NightmareHeart": 2,
+   "440_WickedBar": 10
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 563_VolLongSwordNVMShield"
+ },
+ {
+  "id": "Craft_Shield_WoodenShield",
+  "result": "140_WoodenShield",
+  "qty": 1,
+  "cost": {
+   "Wood": 40,
+   "36_Branch": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 140_WoodenShield"
+ },
+ {
+  "id": "Craft_Tool_CopperAxe",
+  "result": "25_CopperAxe",
+  "qty": 1,
+  "cost": {
+   "170_CopperBar": 5,
+   "WoodAxe": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 25_CopperAxe"
+ },
+ {
+  "id": "Craft_Tool_CopperPickAxe",
+  "result": "24_CopperPick",
+  "qty": 1,
+  "cost": {
+   "170_CopperBar": 5,
+   "WoodPick": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 24_CopperPick"
+ },
+ {
+  "id": "Craft_Tool_ErbiumPickAxe",
+  "result": "552_ErbiumPick",
+  "qty": 1,
+  "cost": {
+   "285_ErbiumBar": 20,
+   "28_GoldPick": 1
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 552_ErbiumPick"
+ },
+ {
+  "id": "Craft_Tool_GoldAxe",
+  "result": "29_GoldAxe",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 20,
+   "27_IronAxe": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 29_GoldAxe"
+ },
+ {
+  "id": "Craft_Tool_GoldPickAxe",
+  "result": "28_GoldPick",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 20,
+   "26_IronPick": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 28_GoldPick"
+ },
+ {
+  "id": "Craft_Tool_IronAxe",
+  "result": "27_IronAxe",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 20,
+   "25_CopperAxe": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 27_IronAxe"
+ },
+ {
+  "id": "Craft_Tool_IronPickAxe",
+  "result": "26_IronPick",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 20,
+   "24_CopperPick": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 26_IronPick"
+ },
+ {
+  "id": "Craft_Trap_BellBomb",
+  "result": "67_BellBomb",
+  "qty": 1,
+  "cost": {
+   "130_Coal": 1,
+   "Copper": 2
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 67_BellBomb"
+ },
+ {
+  "id": "Craft_Trap_BigBomb",
+  "result": "47_ExplodeTrap",
+  "qty": 1,
+  "cost": {
+   "130_Coal": 1,
+   "Iron": 2
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 47_ExplodeTrap"
+ },
+ {
+  "id": "Craft_Trap_BigSpikes",
+  "result": "203_BigWoodSpikes",
+  "qty": 1,
+  "cost": {
+   "Wood": 5,
+   "164_Nail": 5,
+   "36_Branch": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 203_BigWoodSpikes"
+ },
+ {
+  "id": "Craft_Trap_Board",
+  "result": "128_WoodBoard",
+  "qty": 1,
+  "cost": {
+   "Wood": 1,
+   "36_Branch": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 128_WoodBoard"
+ },
+ {
+  "id": "Craft_Trap_Cannon",
+  "result": "166_TrapGun",
+  "qty": 1,
+  "cost": {
+   "42_Scarab": 15,
+   "Copper": 5,
+   "Wood": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 166_TrapGun"
+ },
+ {
+  "id": "Craft_Trap_CannonRefill",
+  "result": "168_CannonBallsRefill",
+  "qty": 1,
+  "cost": {
+   "42_Scarab": 5,
+   "Copper": 3,
+   "Rock": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 168_CannonBallsRefill"
+ },
+ {
+  "id": "Craft_Trap_Coal",
+  "result": "130_Coal",
+  "qty": 1,
+  "cost": {
+   "Wood": 5,
+   "36_Branch": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 130_Coal"
+ },
+ {
+  "id": "Craft_Trap_Fireplace",
+  "result": "142_Campfire",
+  "qty": 1,
+  "cost": {
+   "130_Coal": 1,
+   "Wood": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 142_Campfire"
+ },
+ {
+  "id": "Craft_Trap_FireplaceMana",
+  "result": "165_ManaFire",
+  "qty": 1,
+  "cost": {
+   "130_Coal": 1,
+   "Wood": 10,
+   "19_BlueFlower": 2
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 165_ManaFire"
+ },
+ {
+  "id": "Craft_Trap_MissileTrap",
+  "result": "228_MissileTrap",
+  "qty": 1,
+  "cost": {
+   "Copper": 5,
+   "Iron": 5,
+   "42_Scarab": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 228_MissileTrap"
+ },
+ {
+  "id": "Craft_Trap_MissileTrapRefill",
+  "result": "230_MissileTrapRefill",
+  "qty": 1,
+  "cost": {
+   "Iron": 2,
+   "130_Coal": 3,
+   "42_Scarab": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 230_MissileTrapRefill"
+ },
+ {
+  "id": "Craft_Trap_Nail",
+  "result": "164_Nail",
+  "qty": 1,
+  "cost": {
+   "Rock": 1,
+   "36_Branch": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 164_Nail"
+ },
+ {
+  "id": "Craft_Trap_SmallSpikes",
+  "result": "163_WoodSpikes",
+  "qty": 1,
+  "cost": {
+   "Wood": 1,
+   "164_Nail": 1,
+   "36_Branch": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 163_WoodSpikes"
+ },
+ {
+  "id": "Craft_Trap_StoneCannon",
+  "result": "225_TrapStoneCannon",
+  "qty": 1,
+  "cost": {
+   "42_Scarab": 10,
+   "Rock": 5,
+   "Wood": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 225_TrapStoneCannon"
+ },
+ {
+  "id": "Craft_Trap_StoneCannonRefill",
+  "result": "227_StoneCannonRefill",
+  "qty": 1,
+  "cost": {
+   "42_Scarab": 5,
+   "130_Coal": 3,
+   "Rock": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 227_StoneCannonRefill"
+ },
+ {
+  "id": "Craft_Trap_StoneWall",
+  "result": "127_StoneWall",
+  "qty": 1,
+  "cost": {
+   "Rock": 12,
+   "Wood": 12
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 127_StoneWall"
+ },
+ {
+  "id": "Craft_Trap_StoneWall2",
+  "result": "135_StoneWall_3",
+  "qty": 1,
+  "cost": {
+   "Rock": 12,
+   "Copper": 5,
+   "Wood": 12
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 135_StoneWall_3"
+ },
+ {
+  "id": "Craft_Trap_StoneWall3",
+  "result": "136_StoneWall_4",
+  "qty": 1,
+  "cost": {
+   "Rock": 12,
+   "Iron": 5,
+   "Wood": 12
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 136_StoneWall_4"
+ },
+ {
+  "id": "Craft_Trap_StoneWall4",
+  "result": "137_StoneWall_5",
+  "qty": 1,
+  "cost": {
+   "Rock": 12,
+   "Gold": 5,
+   "Wood": 12
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 137_StoneWall_5"
+ },
+ {
+  "id": "Craft_Weapon_BloodLongSword",
+  "result": "289_LongSwordBlood",
+  "qty": 1,
+  "cost": {
+   "288_LongSwordSapphire": 1,
+   "59_OldRoot": 50,
+   "285_ErbiumBar": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 289_LongSwordBlood"
+ },
+ {
+  "id": "Craft_Weapon_BlueLaser",
+  "result": "316_BlueGun",
+  "qty": 1,
+  "cost": {
+   "315_GreenGun": 1,
+   "173_GoldBar": 25,
+   "63_WaterCrystal": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 316_BlueGun"
+ },
+ {
+  "id": "Craft_Weapon_BlueNight",
+  "result": "80_BlueNight",
+  "qty": 1,
+  "cost": {
+   "78_GoldenNight": 1,
+   "42_Scarab": 50,
+   "171_IronBar": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 80_BlueNight"
+ },
+ {
+  "id": "Craft_Weapon_BlueSaber",
+  "result": "30_BlueSaber",
+  "qty": 1,
+  "cost": {
+   "63_WaterCrystal": 50,
+   "171_IronBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 30_BlueSaber"
+ },
+ {
+  "id": "Craft_Weapon_BlueStaff",
+  "result": "208_BlueStaff",
+  "qty": 1,
+  "cost": {
+   "172_SilverBar": 25,
+   "64_FireCrystal": 50,
+   "212_MagicWand": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 208_BlueStaff"
+ },
+ {
+  "id": "Craft_Weapon_BowFire",
+  "result": "310_FireBow",
+  "qty": 1,
+  "cost": {
+   "309_SteelBow": 1,
+   "149_Linen": 80,
+   "64_FireCrystal": 65
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 310_FireBow"
+ },
+ {
+  "id": "Craft_Weapon_BowIcy",
+  "result": "313_IcyBow",
+  "qty": 1,
+  "cost": {
+   "309_SteelBow": 1,
+   "149_Linen": 80,
+   "63_WaterCrystal": 65
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 313_IcyBow"
+ },
+ {
+  "id": "Craft_Weapon_BowNormal",
+  "result": "308_Bow",
+  "qty": 1,
+  "cost": {
+   "306_WeakBow": 1,
+   "34_Bone": 50,
+   "170_CopperBar": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 308_Bow"
+ },
+ {
+  "id": "Craft_Weapon_BowSteel",
+  "result": "309_SteelBow",
+  "qty": 1,
+  "cost": {
+   "308_Bow": 1,
+   "171_IronBar": 25,
+   "48_HoneyBug": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 309_SteelBow"
+ },
+ {
+  "id": "Craft_Weapon_BowWeak",
+  "result": "306_WeakBow",
+  "qty": 1,
+  "cost": {
+   "Wood": 99,
+   "40_Root": 10,
+   "170_CopperBar": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 306_WeakBow"
+ },
+ {
+  "id": "Craft_Weapon_ChocolateSword",
+  "result": "599_ChocoSword",
+  "qty": 1,
+  "cost": {
+   "594_HazardStick": 1,
+   "369_HellBar": 65,
+   "410_DarkStone": 2
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 599_ChocoSword"
+ },
+ {
+  "id": "Craft_Weapon_ColdSword",
+  "result": "395_ColdSword",
+  "qty": 1,
+  "cost": {
+   "399_ColdSword_P3": 1,
+   "335_BoobyFiire": 99,
+   "285_ErbiumBar": 300
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 395_ColdSword"
+ },
+ {
+  "id": "Craft_Weapon_ColdSwordBig",
+  "result": "396_ColdSwordBig",
+  "qty": 1,
+  "cost": {
+   "399_ColdSword_P3": 1,
+   "335_BoobyFiire": 99,
+   "285_ErbiumBar": 300
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 396_ColdSwordBig"
+ },
+ {
+  "id": "Craft_Weapon_ColdSword_p1",
+  "result": "397_ColdSword_P1",
+  "qty": 1,
+  "cost": {
+   "114_CopperSwordBase": 1,
+   "113_IronSwordBase": 1,
+   "115_GoldSwordBase": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 397_ColdSword_P1"
+ },
+ {
+  "id": "Craft_Weapon_ColdSword_p2",
+  "result": "398_ColdSword_P2",
+  "qty": 1,
+  "cost": {
+   "397_ColdSword_P1": 1,
+   "171_IronBar": 99,
+   "19_BlueFlower": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 398_ColdSword_P2"
+ },
+ {
+  "id": "Craft_Weapon_ColdSword_p3",
+  "result": "399_ColdSword_P3",
+  "qty": 1,
+  "cost": {
+   "398_ColdSword_P2": 1,
+   "368_LightBar": 50,
+   "367_DarkBar": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 399_ColdSword_P3"
+ },
+ {
+  "id": "Craft_Weapon_DarkMoon",
+  "result": "560_DarkMoon",
+  "qty": 1,
+  "cost": {
+   "524_MoonBlade5": 1,
+   "410_DarkStone": 15,
+   "367_DarkBar": 65
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 560_DarkMoon"
+ },
+ {
+  "id": "Craft_Weapon_DoubleEdge2",
+  "result": "473_DoubleEdge2",
+  "qty": 1,
+  "cost": {
+   "472_DoubleEdge": 1,
+   "57_PowerBug": 50,
+   "88_HolyKnight": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 473_DoubleEdge2"
+ },
+ {
+  "id": "Craft_Weapon_DoubleEdge3",
+  "result": "474_DoubleEdge3",
+  "qty": 1,
+  "cost": {
+   "473_DoubleEdge2": 1,
+   "285_ErbiumBar": 100,
+   "322_DarkMineral": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 474_DoubleEdge3"
+ },
+ {
+  "id": "Craft_Weapon_DoubleEdge4",
+  "result": "475_DoubleEdge4",
+  "qty": 1,
+  "cost": {
+   "474_DoubleEdge3": 1,
+   "440_WickedBar": 100,
+   "410_DarkStone": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 475_DoubleEdge4"
+ },
+ {
+  "id": "Craft_Weapon_EmperorSword",
+  "result": "596_EmperSword",
+  "qty": 1,
+  "cost": {
+   "599_ChocoSword": 1,
+   "588_RedSword": 1,
+   "440_WickedBar": 10
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 596_EmperSword"
+ },
+ {
+  "id": "Craft_Weapon_EvilAxe",
+  "result": "379_EvilAxe",
+  "qty": 1,
+  "cost": {
+   "251_VolAxe": 1,
+   "373_EvilBar": 75,
+   "383_EvilApple": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 379_EvilAxe"
+ },
+ {
+  "id": "Craft_Weapon_Excalibur",
+  "result": "81_Excalibur",
+  "qty": 1,
+  "cost": {
+   "82_PurpleMist": 1,
+   "43_Shell": 75,
+   "41_Scale": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 81_Excalibur"
+ },
+ {
+  "id": "Craft_Weapon_FireBrand",
+  "result": "79_FireBrand",
+  "qty": 1,
+  "cost": {
+   "80_BlueNight": 1,
+   "56_FireBug": 35,
+   "64_FireCrystal": 35
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 79_FireBrand"
+ },
+ {
+  "id": "Craft_Weapon_FireStaff",
+  "result": "102_FireStaff",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 25,
+   "64_FireCrystal": 50,
+   "212_MagicWand": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 102_FireStaff"
+ },
+ {
+  "id": "Craft_Weapon_FiresDevil",
+  "result": "89_FiresDevil",
+  "qty": 1,
+  "cost": {
+   "81_Excalibur": 1,
+   "173_GoldBar": 75,
+   "64_FireCrystal": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 89_FiresDevil"
+ },
+ {
+  "id": "Craft_Weapon_GoldStaff",
+  "result": "210_GoldStaff",
+  "qty": 1,
+  "cost": {
+   "173_GoldBar": 25,
+   "66_DarkCrystal": 50,
+   "212_MagicWand": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 210_GoldStaff"
+ },
+ {
+  "id": "Craft_Weapon_GoldenNight",
+  "result": "78_GoldenNight",
+  "qty": 1,
+  "cost": {
+   "46_Gradius": 1,
+   "Copper": 40,
+   "Rock": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 78_GoldenNight"
+ },
+ {
+  "id": "Craft_Weapon_Gradius",
+  "result": "46_Gradius",
+  "qty": 1,
+  "cost": {
+   "Copper": 15,
+   "Rock": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 46_Gradius"
+ },
+ {
+  "id": "Craft_Weapon_GreenLaser",
+  "result": "315_GreenGun",
+  "qty": 1,
+  "cost": {
+   "101_LaserGun": 1,
+   "172_SilverBar": 25,
+   "65_EarthCrystal": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 315_GreenGun"
+ },
+ {
+  "id": "Craft_Weapon_HalloweenSword",
+  "result": "495_HalloweenSword",
+  "qty": 1,
+  "cost": {
+   "411_RainbowBlade": 1,
+   "475_DoubleEdge4": 1,
+   "477_SpearSword3": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 495_HalloweenSword"
+ },
+ {
+  "id": "Craft_Weapon_HazardStick",
+  "result": "594_HazardStick",
+  "qty": 1,
+  "cost": {
+   "285_ErbiumBar": 99,
+   "322_DarkMineral": 99,
+   "55_HeroBug": 99
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 594_HazardStick"
+ },
+ {
+  "id": "Craft_Weapon_HellBlade",
+  "result": "380_HellSword",
+  "qty": 1,
+  "cost": {
+   "252_VolSword": 1,
+   "369_HellBar": 75,
+   "383_EvilApple": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 380_HellSword"
+ },
+ {
+  "id": "Craft_Weapon_HellSpike",
+  "result": "496_HellSpike",
+  "qty": 1,
+  "cost": {
+   "321_VolLongSword": 1,
+   "530_HellSword2": 1,
+   "28_GoldPick": 1
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 496_HellSpike"
+ },
+ {
+  "id": "Craft_Weapon_HellSpike2",
+  "result": "559_HellSpike2",
+  "qty": 1,
+  "cost": {
+   "440_WickedBar": 25,
+   "496_HellSpike": 1,
+   "553_NightmareHeart": 5
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 559_HellSpike2"
+ },
+ {
+  "id": "Craft_Weapon_HolyKnight",
+  "result": "88_HolyKnight",
+  "qty": 1,
+  "cost": {
+   "84_KingsMace": 1,
+   "35_Crystal": 75,
+   "173_GoldBar": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 88_HolyKnight"
+ },
+ {
+  "id": "Craft_Weapon_KingsMace",
+  "result": "84_KingsMace",
+  "qty": 1,
+  "cost": {
+   "85_KnightsMantle": 1,
+   "61_Dongle": 25,
+   "173_GoldBar": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 84_KingsMace"
+ },
+ {
+  "id": "Craft_Weapon_KnightsMantle",
+  "result": "85_KnightsMantle",
+  "qty": 1,
+  "cost": {
+   "87_WoodKing": 1,
+   "80_BlueNight": 1,
+   "34_Bone": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 85_KnightsMantle"
+ },
+ {
+  "id": "Craft_Weapon_LaserGun",
+  "result": "101_LaserGun",
+  "qty": 1,
+  "cost": {
+   "31_Pistol": 1,
+   "66_DarkCrystal": 50,
+   "171_IronBar": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 101_LaserGun"
+ },
+ {
+  "id": "Craft_Weapon_LongSword",
+  "result": "286_LongSword",
+  "qty": 1,
+  "cost": {
+   "171_IronBar": 20,
+   "62_StickyBone": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 286_LongSword"
+ },
+ {
+  "id": "Craft_Weapon_LongSwordGold",
+  "result": "287_LongSwordGold",
+  "qty": 1,
+  "cost": {
+   "286_LongSword": 1,
+   "173_GoldBar": 20,
+   "56_FireBug": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 287_LongSwordGold"
+ },
+ {
+  "id": "Craft_Weapon_LongSwordSapphire",
+  "result": "288_LongSwordSapphire",
+  "qty": 1,
+  "cost": {
+   "287_LongSwordGold": 1,
+   "172_SilverBar": 50,
+   "57_PowerBug": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 288_LongSwordSapphire"
+ },
+ {
+  "id": "Craft_Weapon_MagicWand",
+  "result": "212_MagicWand",
+  "qty": 1,
+  "cost": {
+   "Wood": 25,
+   "36_Branch": 25,
+   "Copper": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 212_MagicWand"
+ },
+ {
+  "id": "Craft_Weapon_Modina4",
+  "result": "497_Modina4",
+  "qty": 1,
+  "cost": {
+   "498_Modina3": 1,
+   "511_ModinaPart4": 1,
+   "510_ModinaPart3": 1
+  },
+  "duration": 0,
+  "min_version": 1.99399995803833,
+  "note": "Bản gốc • sản phẩm 497_Modina4"
+ },
+ {
+  "id": "Craft_Weapon_NvmBlade",
+  "result": "546_NightmareBlade1",
+  "qty": 1,
+  "cost": {
+   "335_BoobyFiire": 75,
+   "373_EvilBar": 100,
+   "57_PowerBug": 15
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 546_NightmareBlade1"
+ },
+ {
+  "id": "Craft_Weapon_NvmBlade2",
+  "result": "546_NightmareBlade2",
+  "qty": 1,
+  "cost": {
+   "546_NightmareBlade1": 1,
+   "440_WickedBar": 100,
+   "410_DarkStone": 10
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 546_NightmareBlade2"
+ },
+ {
+  "id": "Craft_Weapon_NvmBlade3",
+  "result": "546_NightmareBlade3",
+  "qty": 1,
+  "cost": {
+   "546_NightmareBlade2": 1,
+   "548_NightmareBar": 85,
+   "553_NightmareHeart": 10
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 546_NightmareBlade3"
+ },
+ {
+  "id": "Craft_Weapon_Pistol",
+  "result": "31_Pistol",
+  "qty": 1,
+  "cost": {
+   "Rock": 50,
+   "170_CopperBar": 15,
+   "62_StickyBone": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 31_Pistol"
+ },
+ {
+  "id": "Craft_Weapon_Plunger",
+  "result": "83_Plunger",
+  "qty": 1,
+  "cost": {
+   "52_Jelly": 15,
+   "43_Shell": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 83_Plunger"
+ },
+ {
+  "id": "Craft_Weapon_PoisonIvy",
+  "result": "90_PoisonIvy",
+  "qty": 1,
+  "cost": {
+   "81_Excalibur": 1,
+   "173_GoldBar": 75,
+   "66_DarkCrystal": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 90_PoisonIvy"
+ },
+ {
+  "id": "Craft_Weapon_PoleBlue",
+  "result": "292_PoleaxeBlue",
+  "qty": 1,
+  "cost": {
+   "290_Poleaxe": 1,
+   "172_SilverBar": 50,
+   "38_Horn": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 292_PoleaxeBlue"
+ },
+ {
+  "id": "Craft_Weapon_PoleRed",
+  "result": "291_PoleaxeRed",
+  "qty": 1,
+  "cost": {
+   "292_PoleaxeBlue": 1,
+   "285_ErbiumBar": 50,
+   "150_HardenLeather": 50
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 291_PoleaxeRed"
+ },
+ {
+  "id": "Craft_Weapon_Pumpsword",
+  "result": "626_Pumpsword",
+  "qty": 1,
+  "cost": {
+   "626_Pumpsword1": 1,
+   "626_Pumpsword2": 1,
+   "626_Pumpsword3": 1
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 626_Pumpsword"
+ },
+ {
+  "id": "Craft_Weapon_PurpleMist",
+  "result": "82_PurpleMist",
+  "qty": 1,
+  "cost": {
+   "80_BlueNight": 1,
+   "52_Jelly": 50,
+   "54_StinkBug": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 82_PurpleMist"
+ },
+ {
+  "id": "Craft_Weapon_RainbowSword",
+  "result": "411_RainbowBlade",
+  "qty": 1,
+  "cost": {
+   "410_DarkStone": 1,
+   "409_TopazStone": 1,
+   "373_EvilBar": 150
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 411_RainbowBlade"
+ },
+ {
+  "id": "Craft_Weapon_RedSword",
+  "result": "588_RedSword",
+  "qty": 1,
+  "cost": {
+   "594_HazardStick": 1,
+   "367_DarkBar": 65,
+   "410_DarkStone": 2
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 588_RedSword"
+ },
+ {
+  "id": "Craft_Weapon_SpearSword2",
+  "result": "477_SpearSword2",
+  "qty": 1,
+  "cost": {
+   "476_SpearSword": 1,
+   "285_ErbiumBar": 100,
+   "55_HeroBug": 100
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 477_SpearSword2"
+ },
+ {
+  "id": "Craft_Weapon_SpearSword3",
+  "result": "477_SpearSword3",
+  "qty": 1,
+  "cost": {
+   "477_SpearSword2": 1,
+   "440_WickedBar": 100,
+   "410_DarkStone": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 477_SpearSword3"
+ },
+ {
+  "id": "Craft_Weapon_Staff",
+  "result": "109_Staff",
+  "qty": 1,
+  "cost": {
+   "Wood": 50,
+   "36_Branch": 50,
+   "Copper": 5
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 109_Staff"
+ },
+ {
+  "id": "Craft_Weapon_StaffOfHealing",
+  "result": "352_HealingStaff",
+  "qty": 1,
+  "cost": {
+   "109_Staff": 1,
+   "171_IronBar": 25,
+   "19_BlueFlower": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 352_HealingStaff"
+ },
+ {
+  "id": "Craft_Weapon_Tsu5",
+  "result": "613_Tsurigi5",
+  "qty": 1,
+  "cost": {
+   "447_Tsurigi4": 1,
+   "548_NightmareBar": 70,
+   "553_NightmareHeart": 8
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 613_Tsurigi5"
+ },
+ {
+  "id": "Craft_Weapon_Unlawful",
+  "result": "86_Unlawful",
+  "qty": 1,
+  "cost": {
+   "83_Plunger": 1,
+   "54_StinkBug": 25,
+   "37_Hide": 25
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 86_Unlawful"
+ },
+ {
+  "id": "Craft_Weapon_VolAxe",
+  "result": "251_VolAxe",
+  "qty": 1,
+  "cost": {
+   "29_GoldAxe": 1,
+   "285_ErbiumBar": 75,
+   "57_PowerBug": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 251_VolAxe"
+ },
+ {
+  "id": "Craft_Weapon_VolBlade",
+  "result": "252_VolSword",
+  "qty": 1,
+  "cost": {
+   "89_FiresDevil": 1,
+   "285_ErbiumBar": 75,
+   "57_PowerBug": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 252_VolSword"
+ },
+ {
+  "id": "Craft_Weapon_VolLongBlade",
+  "result": "321_VolLongSword",
+  "qty": 1,
+  "cost": {
+   "252_VolSword": 1,
+   "322_DarkMineral": 75,
+   "55_HeroBug": 75
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 321_VolLongSword"
+ },
+ {
+  "id": "Craft_Weapon_VolLongBladeNVM",
+  "result": "562_VolLongSwordNVM",
+  "qty": 1,
+  "cost": {
+   "321_VolLongSword": 1,
+   "548_NightmareBar": 5,
+   "440_WickedBar": 10
+  },
+  "duration": 0,
+  "min_version": 1.9987000226974487,
+  "note": "Bản gốc • sản phẩm 562_VolLongSwordNVM"
+ },
+ {
+  "id": "Craft_Weapon_WoodKing",
+  "result": "87_WoodKing",
+  "qty": 1,
+  "cost": {
+   "Wood": 25,
+   "36_Branch": 25,
+   "Copper": 15
+  },
+  "duration": 0,
+  "min_version": 0.0,
+  "note": "Bản gốc • sản phẩm 87_WoodKing"
+ },
+ {
+  "id": "EggHatching",
+  "result": "139_MonsterEgg",
+  "qty": 1,
+  "cost": {
+   "139_MonsterEgg": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 139_MonsterEgg"
+ },
+ {
+  "id": "EggHatching_2",
+  "result": "205_MonsterEgg_2",
+  "qty": 1,
+  "cost": {
+   "205_MonsterEgg_2": 1
+  },
+  "duration": 1200,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 1200s • sản phẩm 205_MonsterEgg_2"
+ },
+ {
+  "id": "EggHatching_3",
+  "result": "234_MonsterEgg_3",
+  "qty": 1,
+  "cost": {
+   "234_MonsterEgg_3": 1
+  },
+  "duration": 1500,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 1500s • sản phẩm 234_MonsterEgg_3"
+ },
+ {
+  "id": "EggHatching_4",
+  "result": "299_MonsterEgg_4",
+  "qty": 1,
+  "cost": {
+   "299_MonsterEgg_4": 1
+  },
+  "duration": 1800,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 1800s • sản phẩm 299_MonsterEgg_4"
+ },
+ {
+  "id": "EggHatching_5",
+  "result": "350_MonsterEgg_5",
+  "qty": 1,
+  "cost": {
+   "350_MonsterEgg_5": 1
+  },
+  "duration": 3600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 3600s • sản phẩm 350_MonsterEgg_5"
+ },
+ {
+  "id": "EggHatching_EventEgg1",
+  "result": "488_EventBag",
+  "qty": 1,
+  "cost": {
+   "488_EventBag": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 488_EventBag"
+ },
+ {
+  "id": "EggHatching_EventEgg2",
+  "result": "489_EventBag2",
+  "qty": 1,
+  "cost": {
+   "489_EventBag2": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 489_EventBag2"
+ },
+ {
+  "id": "EggHatching_EventEgg3",
+  "result": "490_EventBag3",
+  "qty": 1,
+  "cost": {
+   "490_EventBag3": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 490_EventBag3"
+ },
+ {
+  "id": "EggHatching_EventEgg4",
+  "result": "491_EventBag4",
+  "qty": 1,
+  "cost": {
+   "491_EventBag4": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 491_EventBag4"
+ },
+ {
+  "id": "EggHatching_EventEgg5",
+  "result": "492_EventBag5",
+  "qty": 1,
+  "cost": {
+   "492_EventBag5": 1
+  },
+  "duration": 600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 600s • sản phẩm 492_EventBag5"
+ },
+ {
+  "id": "EggHatching_EventEgg6CNY",
+  "result": "517_EventBag6CNY",
+  "qty": 1,
+  "cost": {
+   "517_EventBag6CNY": 1
+  },
+  "duration": 10,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 10s • sản phẩm 517_EventBag6CNY"
+ },
+ {
+  "id": "EggHatching_EventEgg6EASTER",
+  "result": "537_EventBag7Easter",
+  "qty": 1,
+  "cost": {
+   "537_EventBag7Easter": 1
+  },
+  "duration": 3600,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 3600s • sản phẩm 537_EventBag7Easter"
+ },
+ {
+  "id": "EggHatching_EventEggAutumn",
+  "result": "668_AutumnEgg",
+  "qty": 1,
+  "cost": {
+   "668_AutumnEgg": 1
+  },
+  "duration": 60,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 60s • sản phẩm 668_AutumnEgg"
+ },
+ {
+  "id": "EggHatching_EventEggHalloween",
+  "result": "671_HalloEgg",
+  "qty": 1,
+  "cost": {
+   "671_HalloEgg": 1
+  },
+  "duration": 60,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 60s • sản phẩm 671_HalloEgg"
+ },
+ {
+  "id": "EggHatching_EventEggXMAS",
+  "result": "633_XmasBag",
+  "qty": 1,
+  "cost": {
+   "633_XmasBag": 1
+  },
+  "duration": 10,
+  "min_version": 0.0,
+  "note": "Bản gốc • thời gian 10s • sản phẩm 633_XmasBag"
+ }
+]

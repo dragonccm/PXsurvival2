@@ -1,0 +1,813 @@
+{
+  "schema": 1,
+  "source": "APK 1.99969 sharedassets1: ItemAsset.hatchList (+0x458) -> DropAssetList.drops (+0x38)",
+  "timed_recipes": 15,
+  "reward_edges": 80,
+  "hatches": {
+    "EggHatching": {
+      "egg_item": "139_MonsterEgg",
+      "egg_name": "Monster Egg",
+      "hatch_list": "MonsterEggHatchList",
+      "hatch_list_path_id": 2658,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "138_PetSnowBall",
+          "name": "Snowball",
+          "native_type": 16,
+          "original_id": 1490875,
+          "pet_asset": "Pet_Snowball",
+          "path_id": 2834
+        },
+        {
+          "item_id": "189_PetGoldBall",
+          "name": "Goldball",
+          "native_type": 16,
+          "original_id": 1490878,
+          "pet_asset": "Pet_GoldBall",
+          "path_id": 2879
+        },
+        {
+          "item_id": "188_PetFireball",
+          "name": "Fireball",
+          "native_type": 16,
+          "original_id": 1490877,
+          "pet_asset": "Pet_Fireball",
+          "path_id": 2878
+        },
+        {
+          "item_id": "187_PetWaterBall",
+          "name": "Waterball",
+          "native_type": 16,
+          "original_id": 1490876,
+          "pet_asset": "Pet_Waterball",
+          "path_id": 2877
+        }
+      ]
+    },
+    "EggHatching_2": {
+      "egg_item": "205_MonsterEgg_2",
+      "egg_name": "Monster Egg",
+      "hatch_list": "MonsterEggHatchList_2",
+      "hatch_list_path_id": 2659,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "204_PetRexy",
+          "name": "Rexy",
+          "native_type": 16,
+          "original_id": 1490893,
+          "pet_asset": "Pet_Rexy",
+          "path_id": 2894
+        },
+        {
+          "item_id": "206_PetGrrr",
+          "name": "Grrr",
+          "native_type": 16,
+          "original_id": 1490895,
+          "pet_asset": "Pet_Grrr",
+          "path_id": 2896
+        },
+        {
+          "item_id": "207_PetShelly",
+          "name": "Shelly",
+          "native_type": 16,
+          "original_id": 1490896,
+          "pet_asset": "Pet_Shelly",
+          "path_id": 2897
+        }
+      ]
+    },
+    "EggHatching_3": {
+      "egg_item": "234_MonsterEgg_3",
+      "egg_name": "Monster Egg",
+      "hatch_list": "MonsterEggHatchList_3",
+      "hatch_list_path_id": 2660,
+      "same_chance": false,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "233_PetChick",
+          "name": "Chicklet",
+          "native_type": 16,
+          "original_id": 2869189,
+          "pet_asset": "Pet_Chick",
+          "path_id": 2920
+        }
+      ]
+    },
+    "EggHatching_4": {
+      "egg_item": "299_MonsterEgg_4",
+      "egg_name": "Monster Egg",
+      "hatch_list": "MonsterEggHatchList_4",
+      "hatch_list_path_id": 2661,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "298_PetWitch",
+          "name": "Mini Wizard",
+          "native_type": 16,
+          "original_id": 267907,
+          "pet_asset": "Pet_Wtich",
+          "path_id": 2989
+        },
+        {
+          "item_id": "300_PetWitch2",
+          "name": "Mini Wizard",
+          "native_type": 16,
+          "original_id": 267905,
+          "pet_asset": "Pet_Wtich2",
+          "path_id": 2992
+        },
+        {
+          "item_id": "301_PetSphere",
+          "name": "Mini Ball",
+          "native_type": 16,
+          "original_id": 267904,
+          "pet_asset": "Pet_Sphere",
+          "path_id": 2993
+        }
+      ]
+    },
+    "EggHatching_5": {
+      "egg_item": "350_MonsterEgg_5",
+      "egg_name": "Monster Egg",
+      "hatch_list": "MonsterEggHatchList_5",
+      "hatch_list_path_id": 2662,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "348_PetGhast",
+          "name": "Ghast",
+          "native_type": 16,
+          "original_id": 323238,
+          "pet_asset": "Pet_Ghast",
+          "path_id": 3042
+        },
+        {
+          "item_id": "349_PetElementStone",
+          "name": "Stone",
+          "native_type": 16,
+          "original_id": 323239,
+          "pet_asset": "Pet_ElementStone",
+          "path_id": 3043
+        },
+        {
+          "item_id": "351_PetDisc",
+          "name": "UFO",
+          "native_type": 16,
+          "original_id": 323241,
+          "pet_asset": "Pet_Disc",
+          "path_id": 3046
+        },
+        {
+          "item_id": "409_TopazStone",
+          "name": "Topaz Stone",
+          "native_type": 12,
+          "original_id": 323315,
+          "pet_asset": null,
+          "path_id": 3108
+        },
+        {
+          "item_id": "436_PetEyeball",
+          "name": "Pet Eyeball",
+          "native_type": 16,
+          "original_id": 323342,
+          "pet_asset": "Pet_Eyeball",
+          "path_id": 3137
+        },
+        {
+          "item_id": "437_PetHand",
+          "name": "Pet Hand",
+          "native_type": 16,
+          "original_id": 323343,
+          "pet_asset": "Pet_Hand",
+          "path_id": 3138
+        }
+      ]
+    },
+    "EggHatching_EventEgg1": {
+      "egg_item": "488_EventBag",
+      "egg_name": "Event Bag",
+      "hatch_list": "MonsterEggHatchList_EventEgg1",
+      "hatch_list_path_id": 2664,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "480_HalloMask1",
+          "name": "Hallo Mask1",
+          "native_type": 5,
+          "original_id": 464364,
+          "pet_asset": null,
+          "path_id": 3185
+        }
+      ]
+    },
+    "EggHatching_EventEgg2": {
+      "egg_item": "489_EventBag2",
+      "egg_name": "Event Bag2",
+      "hatch_list": "MonsterEggHatchList_EventEgg2",
+      "hatch_list_path_id": 2665,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "481_HalloMask2",
+          "name": "Hallo Mask2",
+          "native_type": 5,
+          "original_id": 464365,
+          "pet_asset": null,
+          "path_id": 3186
+        }
+      ]
+    },
+    "EggHatching_EventEgg3": {
+      "egg_item": "490_EventBag3",
+      "egg_name": "Event Bag3",
+      "hatch_list": "MonsterEggHatchList_EventEgg3",
+      "hatch_list_path_id": 2666,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "482_HalloMask3",
+          "name": "Hallo Mask3",
+          "native_type": 5,
+          "original_id": 464366,
+          "pet_asset": null,
+          "path_id": 3187
+        }
+      ]
+    },
+    "EggHatching_EventEgg4": {
+      "egg_item": "491_EventBag4",
+      "egg_name": "Event Bag4",
+      "hatch_list": "MonsterEggHatchList_EventEgg4",
+      "hatch_list_path_id": 2667,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "483_HalloMask4",
+          "name": "Hallo Mask4",
+          "native_type": 5,
+          "original_id": 464367,
+          "pet_asset": null,
+          "path_id": 3188
+        }
+      ]
+    },
+    "EggHatching_EventEgg5": {
+      "egg_item": "492_EventBag5",
+      "egg_name": "Event Bag5",
+      "hatch_list": "MonsterEggHatchList_EventEgg5",
+      "hatch_list_path_id": 2668,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "484_HalloMask5",
+          "name": "Hallo Mask5",
+          "native_type": 5,
+          "original_id": 464368,
+          "pet_asset": null,
+          "path_id": 3189
+        }
+      ]
+    },
+    "EggHatching_EventEgg6CNY": {
+      "egg_item": "517_EventBag6CNY",
+      "egg_name": "Event Bag6CNY",
+      "hatch_list": "MonsterEggHatchList_EventEgg6CNY",
+      "hatch_list_path_id": 2669,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "518_PetChickCNY",
+          "name": "Pet Chick CNY",
+          "native_type": 16,
+          "original_id": 171424922,
+          "pet_asset": "Pet_ChickCNY",
+          "path_id": 3226
+        },
+        {
+          "item_id": "519_PetChickCNY2",
+          "name": "Pet Chick CNY2",
+          "native_type": 16,
+          "original_id": 171424923,
+          "pet_asset": "Pet_ChickCNY2",
+          "path_id": 3227
+        },
+        {
+          "item_id": "520_PetChickCNY3",
+          "name": "Pet Chick CNY3",
+          "native_type": 16,
+          "original_id": 171424924,
+          "pet_asset": "Pet_ChickCNY3",
+          "path_id": 3229
+        },
+        {
+          "item_id": "521_PetChickCNY4",
+          "name": "Pet Chick CNY4",
+          "native_type": 16,
+          "original_id": 171424925,
+          "pet_asset": "Pet_ChickCNY4",
+          "path_id": 3230
+        },
+        {
+          "item_id": "522_PetChickCNY5",
+          "name": "Pet Chick CNY5",
+          "native_type": 16,
+          "original_id": 171425922,
+          "pet_asset": "Pet_ChickCNY5",
+          "path_id": 3231
+        },
+        {
+          "item_id": "634_Lion",
+          "name": "Lion",
+          "native_type": 16,
+          "original_id": 235015449,
+          "pet_asset": "Pet_Lion",
+          "path_id": 3371
+        },
+        {
+          "item_id": "634_LionB",
+          "name": "Lion B",
+          "native_type": 16,
+          "original_id": 235014749,
+          "pet_asset": "Pet_LionB",
+          "path_id": 3372
+        },
+        {
+          "item_id": "635_Lion2",
+          "name": "Lion2",
+          "native_type": 16,
+          "original_id": 235015437,
+          "pet_asset": "Pet_Lion2",
+          "path_id": 3373
+        },
+        {
+          "item_id": "635_LionB2",
+          "name": "Lion B2",
+          "native_type": 16,
+          "original_id": 235014748,
+          "pet_asset": "Pet_LionB2",
+          "path_id": 3374
+        },
+        {
+          "item_id": "636_Lion3",
+          "name": "Lion3",
+          "native_type": 16,
+          "original_id": 235015426,
+          "pet_asset": "Pet_Lion3",
+          "path_id": 3375
+        },
+        {
+          "item_id": "636_LionB3",
+          "name": "Lion B3",
+          "native_type": 16,
+          "original_id": 235014746,
+          "pet_asset": "Pet_LionB3",
+          "path_id": 3376
+        },
+        {
+          "item_id": "637_Lion4",
+          "name": "Lion4",
+          "native_type": 16,
+          "original_id": 235015413,
+          "pet_asset": "Pet_Lion4",
+          "path_id": 3377
+        },
+        {
+          "item_id": "637_LionB4",
+          "name": "Lion B4",
+          "native_type": 16,
+          "original_id": 235014739,
+          "pet_asset": "Pet_LionB4",
+          "path_id": 3378
+        }
+      ]
+    },
+    "EggHatching_EventEgg6EASTER": {
+      "egg_item": "537_EventBag7Easter",
+      "egg_name": "Event Bag7Easter",
+      "hatch_list": "MonsterEggHatchList_EventEgg6EASTER",
+      "hatch_list_path_id": 2670,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "545_PetBunny",
+          "name": "Pet Bunny",
+          "native_type": 16,
+          "original_id": 178683533,
+          "pet_asset": "Pet_Bunny",
+          "path_id": 3257
+        },
+        {
+          "item_id": "687_25Easter",
+          "name": "25Easter",
+          "native_type": 16,
+          "original_id": 273626543,
+          "pet_asset": "Pet_25Easter",
+          "path_id": 3521
+        },
+        {
+          "item_id": "687_25Easter2",
+          "name": "25Easter2",
+          "native_type": 16,
+          "original_id": 273626546,
+          "pet_asset": "Pet_25Easter2",
+          "path_id": 3522
+        },
+        {
+          "item_id": "687_25Easter3",
+          "name": "25Easter3",
+          "native_type": 16,
+          "original_id": 273626550,
+          "pet_asset": "Pet_25Easter3",
+          "path_id": 3523
+        },
+        {
+          "item_id": "694_PetBunnyGhost",
+          "name": "Pet Bunny Ghost",
+          "native_type": 16,
+          "original_id": 303278316,
+          "pet_asset": "Pet_BunnyGhost",
+          "path_id": 3689
+        }
+      ]
+    },
+    "EggHatching_EventEggAutumn": {
+      "egg_item": "668_AutumnEgg",
+      "egg_name": "Autumn Egg",
+      "hatch_list": "MonsterEggHatchList_Autumn",
+      "hatch_list_path_id": 2663,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "sole_drop",
+      "drops": [
+        {
+          "item_id": "667_PetLatern",
+          "name": "Pet Latern",
+          "native_type": 16,
+          "original_id": 254362777,
+          "pet_asset": "Pet_Latern",
+          "path_id": 3471
+        }
+      ]
+    },
+    "EggHatching_EventEggHalloween": {
+      "egg_item": "671_HalloEgg",
+      "egg_name": "Hallo Egg",
+      "hatch_list": "MonsterEggHatchList_Halloween",
+      "hatch_list_path_id": 2671,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "480_HalloMask1",
+          "name": "Hallo Mask1",
+          "native_type": 5,
+          "original_id": 464364,
+          "pet_asset": null,
+          "path_id": 3185
+        },
+        {
+          "item_id": "481_HalloMask2",
+          "name": "Hallo Mask2",
+          "native_type": 5,
+          "original_id": 464365,
+          "pet_asset": null,
+          "path_id": 3186
+        },
+        {
+          "item_id": "482_HalloMask3",
+          "name": "Hallo Mask3",
+          "native_type": 5,
+          "original_id": 464366,
+          "pet_asset": null,
+          "path_id": 3187
+        },
+        {
+          "item_id": "483_HalloMask4",
+          "name": "Hallo Mask4",
+          "native_type": 5,
+          "original_id": 464367,
+          "pet_asset": null,
+          "path_id": 3188
+        },
+        {
+          "item_id": "484_HalloMask5",
+          "name": "Hallo Mask5",
+          "native_type": 5,
+          "original_id": 464368,
+          "pet_asset": null,
+          "path_id": 3189
+        },
+        {
+          "item_id": "485_HalloMask6",
+          "name": "Hallo Mask6",
+          "native_type": 5,
+          "original_id": 464369,
+          "pet_asset": null,
+          "path_id": 3190
+        },
+        {
+          "item_id": "486_HalloMask7",
+          "name": "Hallo Mask7",
+          "native_type": 5,
+          "original_id": 464370,
+          "pet_asset": null,
+          "path_id": 3191
+        },
+        {
+          "item_id": "513_HalloCandy",
+          "name": "Hallo Candy",
+          "native_type": 6,
+          "original_id": 163555232,
+          "pet_asset": null,
+          "path_id": 3221
+        },
+        {
+          "item_id": "514_HalloCandy 1",
+          "name": "Hallo Candy 1",
+          "native_type": 6,
+          "original_id": 163555233,
+          "pet_asset": null,
+          "path_id": 3222
+        },
+        {
+          "item_id": "515_HalloCandy 2",
+          "name": "Hallo Candy 2",
+          "native_type": 6,
+          "original_id": 163555234,
+          "pet_asset": null,
+          "path_id": 3223
+        },
+        {
+          "item_id": "344_HallowStaff",
+          "name": "Hallow Staff",
+          "native_type": 0,
+          "original_id": 323234,
+          "pet_asset": null,
+          "path_id": 3038
+        },
+        {
+          "item_id": "671_WitchHat",
+          "name": "Witch Hat",
+          "native_type": 5,
+          "original_id": 257910989,
+          "pet_asset": null,
+          "path_id": 3483
+        },
+        {
+          "item_id": "670_GhostPet",
+          "name": "Ghost Pet",
+          "native_type": 16,
+          "original_id": 257914067,
+          "pet_asset": "Pet_GhostPet",
+          "path_id": 3476
+        },
+        {
+          "item_id": "670_Pumpkin1",
+          "name": "Pumpkin1",
+          "native_type": 16,
+          "original_id": 257910021,
+          "pet_asset": "Pet_Pumpman",
+          "path_id": 3477
+        },
+        {
+          "item_id": "670_Pumpkin2",
+          "name": "Pumpkin2",
+          "native_type": 16,
+          "original_id": 257910025,
+          "pet_asset": "Pet_Pumpman2",
+          "path_id": 3478
+        },
+        {
+          "item_id": "670_Pumpkin3",
+          "name": "Pumpkin3",
+          "native_type": 16,
+          "original_id": 257910033,
+          "pet_asset": "Pet_Pumpman3",
+          "path_id": 3479
+        },
+        {
+          "item_id": "670_Pumpkin4",
+          "name": "Pumpkin4",
+          "native_type": 16,
+          "original_id": 257910035,
+          "pet_asset": "Pet_Pumpman4",
+          "path_id": 3480
+        },
+        {
+          "item_id": "670_Pumpkin5",
+          "name": "Pumpkin5",
+          "native_type": 16,
+          "original_id": 257910045,
+          "pet_asset": "Pet_Pumpman5",
+          "path_id": 3481
+        }
+      ]
+    },
+    "EggHatching_EventEggXMAS": {
+      "egg_item": "633_XmasBag",
+      "egg_name": "Xmas Bag",
+      "hatch_list": "MonsterEggHatchList_XMas",
+      "hatch_list_path_id": 2672,
+      "same_chance": true,
+      "use_chest_drop": false,
+      "selection": "uniform_inferred_from_sameChance",
+      "drops": [
+        {
+          "item_id": "627_Snowman",
+          "name": "Snowman",
+          "native_type": 16,
+          "original_id": 231209170,
+          "pet_asset": "Pet_Snowman",
+          "path_id": 3356
+        },
+        {
+          "item_id": "627_Snowman2",
+          "name": "Snowman2",
+          "native_type": 16,
+          "original_id": 231378599,
+          "pet_asset": "Pet_Snowman2",
+          "path_id": 3357
+        },
+        {
+          "item_id": "627_SnowmanHat",
+          "name": "Snowman Hat",
+          "native_type": 16,
+          "original_id": 231378612,
+          "pet_asset": "Pet_SnowmanHat",
+          "path_id": 3358
+        },
+        {
+          "item_id": "627_SnowmanHatNeck",
+          "name": "Snowman Hat Neck",
+          "native_type": 16,
+          "original_id": 231378630,
+          "pet_asset": "Pet_SnowmanNeckHat",
+          "path_id": 3359
+        },
+        {
+          "item_id": "627_SnowmanNeck",
+          "name": "Snowman Neck",
+          "native_type": 16,
+          "original_id": 231383484,
+          "pet_asset": "Pet_SnowmanNeck",
+          "path_id": 3360
+        },
+        {
+          "item_id": "679_xmas24Bear",
+          "name": "xmas24Bear",
+          "native_type": 16,
+          "original_id": 262753733,
+          "pet_asset": "Pet_xmasBear",
+          "path_id": 3496
+        },
+        {
+          "item_id": "679_xmas24BearBottom",
+          "name": "xmas24Bear Bottom",
+          "native_type": 16,
+          "original_id": 262753731,
+          "pet_asset": "Pet_xmasBear_bottom",
+          "path_id": 3497
+        },
+        {
+          "item_id": "679_xmas24BearBottomHat",
+          "name": "xmas24Bear Bottom Hat",
+          "native_type": 16,
+          "original_id": 262753730,
+          "pet_asset": "Pet_xmasBear_bottomHat",
+          "path_id": 3498
+        },
+        {
+          "item_id": "679_xmas24Snowman",
+          "name": "xmas24Snowman",
+          "native_type": 16,
+          "original_id": 262753729,
+          "pet_asset": "Pet_xmasSnowman24",
+          "path_id": 3499
+        },
+        {
+          "item_id": "679_xmas24SnowmanBottom",
+          "name": "xmas24Snowman Bottom",
+          "native_type": 16,
+          "original_id": 262753727,
+          "pet_asset": "Pet_xmasSnowman24_Bottom",
+          "path_id": 3500
+        },
+        {
+          "item_id": "679_xmas24SnowmanBottomHat",
+          "name": "xmas24Snowman Bottom Hat",
+          "native_type": 16,
+          "original_id": 262753726,
+          "pet_asset": "Pet_xmasSnowman24_BottomHat",
+          "path_id": 3501
+        },
+        {
+          "item_id": "692_PetPenguin",
+          "name": "Pet Penguin",
+          "native_type": 16,
+          "original_id": 291530374,
+          "pet_asset": "Pet_Penguin",
+          "path_id": 3605
+        },
+        {
+          "item_id": "692_PetPenguin2",
+          "name": "Pet Penguin2",
+          "native_type": 16,
+          "original_id": 291530368,
+          "pet_asset": "Pet_Penguin2",
+          "path_id": 3606
+        },
+        {
+          "item_id": "692_PetPenguin2Cyan",
+          "name": "Pet Penguin2Cyan",
+          "native_type": 16,
+          "original_id": 292047229,
+          "pet_asset": "Pet_Penguin2Cyan",
+          "path_id": 3607
+        },
+        {
+          "item_id": "692_PetPenguin2Green",
+          "name": "Pet Penguin2Green",
+          "native_type": 16,
+          "original_id": 292047228,
+          "pet_asset": "Pet_Penguin2Green",
+          "path_id": 3608
+        },
+        {
+          "item_id": "692_PetPenguin2Red",
+          "name": "Pet Penguin2Red",
+          "native_type": 16,
+          "original_id": 292047219,
+          "pet_asset": "Pet_Penguin2Red",
+          "path_id": 3609
+        },
+        {
+          "item_id": "692_PetPenguin2Yellow",
+          "name": "Pet Penguin2Yellow",
+          "native_type": 16,
+          "original_id": 292047217,
+          "pet_asset": "Pet_Penguin2Yellow",
+          "path_id": 3610
+        },
+        {
+          "item_id": "692_PetPenguinCyan",
+          "name": "Pet Penguin Cyan",
+          "native_type": 16,
+          "original_id": 292047379,
+          "pet_asset": "Pet_PenguinCyan",
+          "path_id": 3611
+        },
+        {
+          "item_id": "692_PetPenguinGreen",
+          "name": "Pet Penguin Green",
+          "native_type": 16,
+          "original_id": 292047383,
+          "pet_asset": "Pet_PenguinGreen",
+          "path_id": 3612
+        },
+        {
+          "item_id": "692_PetPenguinRed",
+          "name": "Pet Penguin Red",
+          "native_type": 16,
+          "original_id": 292047368,
+          "pet_asset": "Pet_PenguinRed",
+          "path_id": 3613
+        },
+        {
+          "item_id": "692_PetPenguinYellow",
+          "name": "Pet Penguin Yellow",
+          "native_type": 16,
+          "original_id": 292047366,
+          "pet_asset": "Pet_PenguinYellow",
+          "path_id": 3614
+        }
+      ]
+    }
+  }
+}

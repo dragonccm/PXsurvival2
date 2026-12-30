@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cg0meos5wn203"
+path="res://.godot/imported/freesound_community-evil-laugh-89423 @314.wav-51a1bc36bc7353e12d1b25da2ca48bf7.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/freesound_community-evil-laugh-89423 @314.wav"
+dest_files=["res://.godot/imported/freesound_community-evil-laugh-89423 @314.wav-51a1bc36bc7353e12d1b25da2ca48bf7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

@@ -1,0 +1,216 @@
+{
+  "wood": {
+    "name": "Gỗ",
+    "kind": "material",
+    "icon": "Resources-Wood.png",
+    "desc": "Gỗ từ cây. Nguyên liệu chế tạo cơ bản."
+  },
+  "rock": {
+    "name": "Đá",
+    "kind": "material",
+    "icon": "Resources-Rock.png",
+    "desc": "Đá từ mỏ đá, dùng làm đá mài và giáp."
+  },
+  "copper": {
+    "name": "Đồng",
+    "kind": "material",
+    "icon": "Resources-CopperOre.png",
+    "desc": "Quặng đồng dùng cho trang bị cấp đầu."
+  },
+  "iron": {
+    "name": "Sắt",
+    "kind": "material",
+    "icon": "Resources-IronOre.png",
+    "desc": "Quặng sắt dùng cho trang bị cấp cao."
+  },
+  "gold": {
+    "name": "Vàng",
+    "kind": "material",
+    "icon": "Resources-GoldOre.png",
+    "desc": "Quặng vàng quý hiếm."
+  },
+  "coal": {
+    "name": "Phân Carbon",
+    "kind": "material",
+    "icon": "Resources-Coal.png",
+    "desc": "Nhiên liệu lò luyện và nguyên liệu hợp kim."
+  },
+  "flower": {
+    "name": "Hoa nguyệt lam",
+    "kind": "material",
+    "icon": "Resources-Flower.png",
+    "desc": "Dược liệu để pha thuốc hồi máu."
+  },
+  "leather": {
+    "name": "Da quái vật",
+    "kind": "material",
+    "icon": "Resources-Leather0.png",
+    "desc": "Da rơi từ quái, dùng may giáp."
+  },
+  "gem": {
+    "name": "Đá quý",
+    "kind": "material",
+    "icon": "Resources-Gem.png",
+    "desc": "Tinh thể quý, vật phẩm trùm và nguyên liệu giáp cao cấp."
+  },
+  "304_Apple": {
+    "name": "Táo",
+    "kind": "consumable",
+    "icon": "Resources-Apple.png",
+    "desc": "Trái cây hồi sinh lực. Hồi 30 HP.",
+    "heal": 30
+  },
+  "16_Potion": {
+    "name": "Thuốc đỏ",
+    "kind": "consumable",
+    "icon": "Resources-PotionRed.png",
+    "desc": "Thuốc hồi máu thông dụng. Hồi 75 HP.",
+    "heal": 75
+  },
+  "18_PotionBig": {
+    "name": "Thuốc đỏ lớn",
+    "kind": "consumable",
+    "icon": "Resources-LargePotionRed.png",
+    "desc": "Thuốc hồi máu cao cấp. Hồi 170 HP.",
+    "heal": 170
+  },
+  "WoodSword": {
+    "name": "Kiếm Gỗ",
+    "kind": "weapon",
+    "icon": "Tools-Sword01.png",
+    "desc": "Kiếm gỗ khởi đầu, nhẹ và dễ chế tạo.",
+    "damage": 13,
+    "tier": 1,
+    "slot": "weapon"
+  },
+  "286_LongSword": {
+    "name": "Trường Kiếm",
+    "kind": "weapon",
+    "icon": "Tools-Sword02.png",
+    "desc": "Trường kiếm rèn từ đồng, sát thương ổn định.",
+    "damage": 25,
+    "tier": 2,
+    "slot": "weapon"
+  },
+  "287_LongSwordGold": {
+    "name": "Hoàng Kim Trường Kiếm",
+    "kind": "weapon",
+    "icon": "Tools-Sword03.png",
+    "desc": "Trường kiếm dát vàng, mạnh hơn hẳn đồng.",
+    "damage": 40,
+    "tier": 3,
+    "slot": "weapon"
+  },
+  "288_LongSwordSapphire": {
+    "name": "Thiên Trường Kiếm",
+    "kind": "weapon",
+    "icon": "Tools-Sword04.png",
+    "desc": "Trường kiếm ngọc bích, vũ khí săn trùm.",
+    "damage": 56,
+    "tier": 4,
+    "slot": "weapon"
+  },
+  "380_HellSword": {
+    "name": "Kiếm Địa Ngục",
+    "kind": "weapon",
+    "icon": "Tools-Sword04.png",
+    "desc": "Kiếm lửa địa ngục, mỗi nhát chém mang sức mạnh hủy diệt.",
+    "damage": 76,
+    "tier": 5,
+    "slot": "weapon"
+  },
+  "WoodAxe": {
+    "name": "Rìu Gỗ",
+    "kind": "tool_axe",
+    "icon": "Tools-Axe.png",
+    "desc": "Rìu gỗ dùng chặt cây.",
+    "tier": 1,
+    "gather": 10,
+    "slot": "axe"
+  },
+  "25_CopperAxe": {
+    "name": "Rìu đồng",
+    "kind": "tool_axe",
+    "icon": "Tools-CopperAxe.png",
+    "desc": "Rìu đồng chặt cây nhanh hơn.",
+    "tier": 2,
+    "gather": 14,
+    "slot": "axe"
+  },
+  "27_IronAxe": {
+    "name": "Rìu sắt",
+    "kind": "tool_axe",
+    "icon": "Tools-IronAxe.png",
+    "desc": "Rìu sắt hạ cây cực nhanh.",
+    "tier": 3,
+    "gather": 18,
+    "slot": "axe"
+  },
+  "WoodPick": {
+    "name": "Cuốc Gỗ",
+    "kind": "tool_pick",
+    "icon": "Tools-PickAxe.png",
+    "desc": "Cuốc gỗ dùng khai thác đá và quặng.",
+    "tier": 1,
+    "gather": 10,
+    "slot": "pick"
+  },
+  "24_CopperPick": {
+    "name": "Đầu cuốc đồng",
+    "kind": "tool_pick",
+    "icon": "Tools-CopperPickAxe.png",
+    "desc": "Cuốc đồng khai thác mỏ nhanh hơn.",
+    "tier": 2,
+    "gather": 14,
+    "slot": "pick"
+  },
+  "26_IronPick": {
+    "name": "Cuốc sắt",
+    "kind": "tool_pick",
+    "icon": "Tools-IronPickAxe.png",
+    "desc": "Cuốc sắt hạ mỏ cực nhanh.",
+    "tier": 3,
+    "gather": 18,
+    "slot": "pick"
+  },
+  "143_LeatherArmor": {
+    "name": "Giáp Da",
+    "kind": "armor",
+    "icon": "Equipment-WoodSet-Body.png",
+    "desc": "Giáp da nhẹ, tăng HP và phòng ngự.",
+    "extra_hp": 18,
+    "defense": 2,
+    "tier": 1,
+    "slot": "armor"
+  },
+  "118_CopperArmor": {
+    "name": "Giáp đồng",
+    "kind": "armor",
+    "icon": "Equipment-CopperSet-Body.png",
+    "desc": "Giáp đồng rèn từ quặng đồng.",
+    "extra_hp": 35,
+    "defense": 5,
+    "tier": 2,
+    "slot": "armor"
+  },
+  "117_IronArmor": {
+    "name": "Áo giáp sắt",
+    "kind": "armor",
+    "icon": "Equipment-IronSet-Body.png",
+    "desc": "Áo giáp sắt vững chắc.",
+    "extra_hp": 60,
+    "defense": 9,
+    "tier": 3,
+    "slot": "armor"
+  },
+  "116_GoldenArmor": {
+    "name": "Áo Giáp Vàng",
+    "kind": "armor",
+    "icon": "Equipment-GoldSet-Body.png",
+    "desc": "Áo giáp vàng tối thượng cho hành trình solo.",
+    "extra_hp": 100,
+    "defense": 15,
+    "tier": 4,
+    "slot": "armor"
+  }
+}

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b8vi25fulpriw"
+path="res://.godot/imported/DaggerAttack_01 @305.wav-cba8d8bb81fb00e202fbf93f8b41cd70.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/DaggerAttack_01 @305.wav"
+dest_files=["res://.godot/imported/DaggerAttack_01 @305.wav-cba8d8bb81fb00e202fbf93f8b41cd70.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

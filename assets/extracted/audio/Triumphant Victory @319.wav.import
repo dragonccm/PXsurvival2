@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bk05pc52up7xn"
+path="res://.godot/imported/Triumphant Victory @319.wav-64c50f41c300b8a9c4cb18cb51349675.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/Triumphant Victory @319.wav"
+dest_files=["res://.godot/imported/Triumphant Victory @319.wav-64c50f41c300b8a9c4cb18cb51349675.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

@@ -1,0 +1,22 @@
+{
+  "en": {
+    "source": "Language.en @249",
+    "terms": 1009
+  },
+  "es": {
+    "source": "Language.es @243",
+    "terms": 1009
+  },
+  "pt": {
+    "source": "Language.pt @247",
+    "terms": 1009
+  },
+  "zh_CN": {
+    "source": "Language.zh-CHS @245",
+    "terms": 1009
+  },
+  "zh_TW": {
+    "source": "Language.zh-CHT @246",
+    "terms": 1009
+  }
+}

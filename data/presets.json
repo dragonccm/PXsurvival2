@@ -1,0 +1,47 @@
+{
+  "normal": {
+    "name": "Nguyên bản",
+    "tag": "Cân bằng gốc",
+    "color": "#f4d35e",
+    "desc": "Hệ số gốc, vàng rơi đủ dùng. Mất 8% coin khi gục ngã.",
+    "enemy_hp": 1.0,
+    "enemy_damage": 1.0,
+    "player_hp": 1.0,
+    "player_damage": 1.0,
+    "drop_rate": 1.0,
+    "craft_cost": 1.0,
+    "xp_rate": 1.0,
+    "coin_rate": 1.0,
+    "coin_loss": 0.08
+  },
+  "easy": {
+    "name": "Dễ",
+    "tag": "Solo Relaxed",
+    "color": "#5fe39a",
+    "desc": "Quái yếu hơn, người chơi khỏe hơn, nguyên liệu dồi dào. Không mất coin khi gục ngã.",
+    "enemy_hp": 0.65,
+    "enemy_damage": 0.55,
+    "player_hp": 1.35,
+    "player_damage": 1.25,
+    "drop_rate": 1.4,
+    "craft_cost": 0.75,
+    "xp_rate": 1.35,
+    "coin_rate": 1.35,
+    "coin_loss": 0.0
+  },
+  "relaxed": {
+    "name": "Rất dễ",
+    "tag": "Power Fantasy",
+    "color": "#ff9f68",
+    "desc": "Trải nghiệm thư giãn: quái rất yếu, trang bị mạnh, tài nguyên hậu hĩnh.",
+    "enemy_hp": 0.4,
+    "enemy_damage": 0.32,
+    "player_hp": 1.75,
+    "player_damage": 1.6,
+    "drop_rate": 1.9,
+    "craft_cost": 0.5,
+    "xp_rate": 1.8,
+    "coin_rate": 1.8,
+    "coin_loss": 0.0
+  }
+}

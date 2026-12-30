@@ -1,0 +1,177 @@
+[
+  {
+    "id": "wood_axe",
+    "result": "WoodAxe",
+    "qty": 1,
+    "cost": {
+      "wood": 3
+    },
+    "note": "Thu hoạch gỗ nhanh hơn"
+  },
+  {
+    "id": "wood_pick",
+    "result": "WoodPick",
+    "qty": 1,
+    "cost": {
+      "wood": 3
+    },
+    "note": "Khai thác đá và quặng"
+  },
+  {
+    "id": "wood_sword",
+    "result": "WoodSword",
+    "qty": 1,
+    "cost": {
+      "wood": 2,
+      "rock": 1
+    },
+    "note": "Vũ khí khởi đầu"
+  },
+  {
+    "id": "potion",
+    "result": "16_Potion",
+    "qty": 1,
+    "cost": {
+      "flower": 2,
+      "304_Apple": 1
+    },
+    "note": "Hồi 75 HP"
+  },
+  {
+    "id": "copper_axe",
+    "result": "25_CopperAxe",
+    "qty": 1,
+    "cost": {
+      "copper": 3,
+      "wood": 2
+    },
+    "note": "Công cụ chặt cây cấp 2"
+  },
+  {
+    "id": "copper_pick",
+    "result": "24_CopperPick",
+    "qty": 1,
+    "cost": {
+      "copper": 3,
+      "wood": 2
+    },
+    "note": "Công cụ khai mỏ cấp 2"
+  },
+  {
+    "id": "long_sword",
+    "result": "286_LongSword",
+    "qty": 1,
+    "cost": {
+      "copper": 4,
+      "wood": 2
+    },
+    "note": "Sát thương 25"
+  },
+  {
+    "id": "big_potion",
+    "result": "18_PotionBig",
+    "qty": 1,
+    "cost": {
+      "16_Potion": 2,
+      "flower": 3
+    },
+    "note": "Hồi 170 HP"
+  },
+  {
+    "id": "leather_armor",
+    "result": "143_LeatherArmor",
+    "qty": 1,
+    "cost": {
+      "leather": 3,
+      "wood": 2
+    },
+    "note": "+18 HP, +2 giáp"
+  },
+  {
+    "id": "copper_armor",
+    "result": "118_CopperArmor",
+    "qty": 1,
+    "cost": {
+      "copper": 4,
+      "leather": 2
+    },
+    "note": "+35 HP, +5 giáp"
+  },
+  {
+    "id": "iron_axe",
+    "result": "27_IronAxe",
+    "qty": 1,
+    "cost": {
+      "iron": 3,
+      "wood": 2
+    },
+    "note": "Công cụ chặt cây cấp 3"
+  },
+  {
+    "id": "iron_pick",
+    "result": "26_IronPick",
+    "qty": 1,
+    "cost": {
+      "iron": 3,
+      "wood": 2
+    },
+    "note": "Công cụ khai mỏ cấp 3"
+  },
+  {
+    "id": "golden_long_sword",
+    "result": "287_LongSwordGold",
+    "qty": 1,
+    "cost": {
+      "gold": 4,
+      "iron": 2,
+      "coal": 2
+    },
+    "note": "Sát thương 40"
+  },
+  {
+    "id": "iron_armor",
+    "result": "117_IronArmor",
+    "qty": 1,
+    "cost": {
+      "iron": 4,
+      "leather": 2,
+      "coal": 2
+    },
+    "note": "+60 HP, +9 giáp"
+  },
+  {
+    "id": "sapphire_long_sword",
+    "result": "288_LongSwordSapphire",
+    "qty": 1,
+    "cost": {
+      "gold": 5,
+      "iron": 3,
+      "gem": 1
+    },
+    "note": "Sát thương 56"
+  },
+  {
+    "id": "golden_armor",
+    "result": "116_GoldenArmor",
+    "qty": 1,
+    "cost": {
+      "gold": 5,
+      "iron": 2,
+      "leather": 2,
+      "gem": 1
+    },
+    "note": "+100 HP, +15 giáp"
+  },
+  {
+    "id": "hell_sword",
+    "result": "380_HellSword",
+    "qty": 1,
+    "cost": {
+      "iron": 5,
+      "gold": 3,
+      "coal": 3,
+      "gem": 2
+    },
+    "note": "Sát thương 76"
+  }
+]

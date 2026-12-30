@@ -1,0 +1,1481 @@
+{
+  "schema": 1,
+  "source": "51 original WAV clips from APK 1.99969; mapping is a documented remake layer",
+  "manifest_count": 51,
+  "native_sound_enum": {
+    "typedef_index": 333,
+    "name": "DGJBKHIHKOF",
+    "members": {
+      "0": "None",
+      "1": "click",
+      "2": "loot",
+      "3": "chopTree",
+      "4": "mineStone",
+      "5": "swingSword",
+      "6": "dialog",
+      "7": "zombieHit",
+      "8": "jump",
+      "9": "takeDamage",
+      "10": "gameover",
+      "11": "camera",
+      "12": "potion",
+      "13": "lightsaber",
+      "14": "sell",
+      "15": "combineFail",
+      "16": "combineSuccess",
+      "17": "combining",
+      "18": "fireball",
+      "19": "gun",
+      "20": "swing2",
+      "21": "swing3",
+      "22": "resurrect",
+      "23": "combineSlot",
+      "24": "portalOpen",
+      "25": "gem",
+      "26": "bossEnd",
+      "27": "explode",
+      "28": "laser",
+      "29": "chestDrop",
+      "30": "spinner",
+      "31": "spinDone",
+      "32": "coin",
+      "33": "spinLoot",
+      "34": "fire",
+      "35": "loadGun",
+      "36": "craft",
+      "37": "gameoverReward",
+      "38": "missiles",
+      "39": "woodTrapDamage",
+      "40": "furnace",
+      "41": "emote",
+      "42": "axe",
+      "43": "longsword",
+      "44": "phaseweapon",
+      "45": "bow",
+      "46": "healing",
+      "47": "JingleBell",
+      "48": "Haunted",
+      "49": "Haunted2"
+    }
+  },
+  "cues": {
+    "menu": {
+      "file": "Casual Theme #6 (Triumph) @292.wav",
+      "name": "Casual Theme #6 (Triumph)",
+      "path_id": 292,
+      "res": "res://assets/extracted/audio/Casual Theme #6 (Triumph) @292.wav",
+      "bytes": 4518188,
+      "channel": "music",
+      "loop": true,
+      "native_enum": null,
+      "mapping_evidence": "curated start-screen theme by title"
+    },
+    "town": {
+      "file": "Hope @317.wav",
+      "name": "Hope",
+      "path_id": 317,
+      "res": "res://assets/extracted/audio/Hope @317.wav",
+      "bytes": 6557228,
+      "channel": "music",
+      "loop": true,
+      "native_enum": null,
+      "mapping_evidence": "curated safe-town theme by title"
+    },
+    "explore": {
+      "file": "Banjo LOOP @311.wav",
+      "name": "Banjo LOOP",
+      "path_id": 311,
+      "res": "res://assets/extracted/audio/Banjo LOOP @311.wav",
+      "bytes": 1731972,
+      "channel": "music",
+      "loop": true,
+      "native_enum": null,
+      "mapping_evidence": "original loop clip; curated exploration theme"
+    },
+    "arena": {
+      "file": "Epic Drums @300.wav",
+      "name": "Epic Drums",
+      "path_id": 300,
+      "res": "res://assets/extracted/audio/Epic Drums @300.wav",
+      "bytes": 7222820,
+      "channel": "music",
+      "loop": true,
+      "native_enum": null,
+      "mapping_evidence": "curated combat rhythm"
+    },
+    "boss": {
+      "file": "Epic( looped ending) @312.wav",
+      "name": "Epic( looped ending)",
+      "path_id": 312,
+      "res": "res://assets/extracted/audio/Epic( looped ending) @312.wav",
+      "bytes": 13575598,
+      "channel": "music",
+      "loop": true,
+      "native_enum": null,
+      "mapping_evidence": "original loop clip; curated boss theme"
+    },
+    "sword_swing": {
+      "file": "SFX_SwordAttack_01 @329.wav",
+      "name": "SFX_SwordAttack_01",
+      "path_id": 329,
+      "res": "res://assets/extracted/audio/SFX_SwordAttack_01 @329.wav",
+      "bytes": 14488,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "swingSword",
+      "mapping_evidence": "clip name + enum name"
+    },
+    "long_sword_swing": {
+      "file": "DaggerAttack_01 @305.wav",
+      "name": "DaggerAttack_01",
+      "path_id": 305,
+      "res": "res://assets/extracted/audio/DaggerAttack_01 @305.wav",
+      "bytes": 50098,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "longsword",
+      "mapping_evidence": "curated slash clip for enum longsword"
+    },
+    "fire_cast": {
+      "file": "SFX_Fire_01 @326.wav",
+      "name": "SFX_Fire_01",
+      "path_id": 326,
+      "res": "res://assets/extracted/audio/SFX_Fire_01 @326.wav",
+      "bytes": 545336,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "fireball",
+      "mapping_evidence": "clip name + enum semantic"
+    },
+    "explosion": {
+      "file": "explode @322.wav",
+      "name": "explode",
+      "path_id": 322,
+      "res": "res://assets/extracted/audio/explode @322.wav",
+      "bytes": 21932,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "explode",
+      "mapping_evidence": "clip name + enum name"
+    },
+    "bow_shot": {
+      "file": "BowArrow @291.wav",
+      "name": "BowArrow",
+      "path_id": 291,
+      "res": "res://assets/extracted/audio/BowArrow @291.wav",
+      "bytes": 106028,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "bow",
+      "mapping_evidence": "clip name + enum name"
+    },
+    "phase_swing": {
+      "file": "swing @315.wav",
+      "name": "swing",
+      "path_id": 315,
+      "res": "res://assets/extracted/audio/swing @315.wav",
+      "bytes": 20256,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "lightsaber",
+      "mapping_evidence": "curated fast whoosh"
+    },
+    "axe_swing": {
+      "file": "BreakingWoodBarrel06 - Mono @298.wav",
+      "name": "BreakingWoodBarrel06 - Mono",
+      "path_id": 298,
+      "res": "res://assets/extracted/audio/BreakingWoodBarrel06 - Mono @298.wav",
+      "bytes": 129874,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "axe",
+      "mapping_evidence": "curated percussive wooden hit"
+    },
+    "missile_launch": {
+      "file": "FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo @303.wav",
+      "name": "FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo",
+      "path_id": 303,
+      "res": "res://assets/extracted/audio/FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo @303.wav",
+      "bytes": 75094,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "missiles",
+      "mapping_evidence": "curated firearm report"
+    },
+    "energy_charge": {
+      "file": "SFX_Charge_01 @310.wav",
+      "name": "SFX_Charge_01",
+      "path_id": 310,
+      "res": "res://assets/extracted/audio/SFX_Charge_01 @310.wav",
+      "bytes": 287036,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "phaseweapon",
+      "mapping_evidence": "clip name + phase energy semantics"
+    },
+    "jingle_bell": {
+      "file": "JingleBell @328.wav",
+      "name": "JingleBell",
+      "path_id": 328,
+      "res": "res://assets/extracted/audio/JingleBell @328.wav",
+      "bytes": 367532,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "JingleBell",
+      "mapping_evidence": "clip name + enum name"
+    },
+    "haunted_strike": {
+      "file": "Haunted Sting @304.wav",
+      "name": "Haunted Sting",
+      "path_id": 304,
+      "res": "res://assets/extracted/audio/Haunted Sting @304.wav",
+      "bytes": 498116,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": "Haunted",
+      "mapping_evidence": "clip name + enum name"
+    },
+    "wood_hit": {
+      "file": "WoodMortar05 - Mono @301.wav",
+      "name": "WoodMortar05 - Mono",
+      "path_id": 301,
+      "res": "res://assets/extracted/audio/WoodMortar05 - Mono @301.wav",
+      "bytes": 189110,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "curated wood-working impact"
+    },
+    "stone_hit": {
+      "file": "MineStone @299.wav",
+      "name": "MineStone",
+      "path_id": 299,
+      "res": "res://assets/extracted/audio/MineStone @299.wav",
+      "bytes": 53234,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "stone_break": {
+      "file": "stoneMine @324.wav",
+      "name": "stoneMine",
+      "path_id": 324,
+      "res": "res://assets/extracted/audio/stoneMine @324.wav",
+      "bytes": 9722,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "craft_start": {
+      "file": "Craft @286.wav",
+      "name": "Craft",
+      "path_id": 286,
+      "res": "res://assets/extracted/audio/Craft @286.wav",
+      "bytes": 100262,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "craft_done": {
+      "file": "Craft_00 @284.wav",
+      "name": "Craft_00",
+      "path_id": 284,
+      "res": "res://assets/extracted/audio/Craft_00 @284.wav",
+      "bytes": 50732,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "pickup": {
+      "file": "SFX_PickItem_01 @302.wav",
+      "name": "SFX_PickItem_01",
+      "path_id": 302,
+      "res": "res://assets/extracted/audio/SFX_PickItem_01 @302.wav",
+      "bytes": 322728,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "potion": {
+      "file": "bubble @287.wav",
+      "name": "bubble",
+      "path_id": 287,
+      "res": "res://assets/extracted/audio/bubble @287.wav",
+      "bytes": 26540,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "curated bubbling drink cue"
+    },
+    "hurt": {
+      "file": "SFX_Hit_03 @323.wav",
+      "name": "SFX_Hit_03",
+      "path_id": 323,
+      "res": "res://assets/extracted/audio/SFX_Hit_03 @323.wav",
+      "bytes": 43508,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    },
+    "enemy_down": {
+      "file": "deathsound @327.wav",
+      "name": "deathsound",
+      "path_id": 327,
+      "res": "res://assets/extracted/audio/deathsound @327.wav",
+      "bytes": 43820,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "curated defeated-enemy cue"
+    },
+    "level_up": {
+      "file": "Quest Finish DRUMS BIG @296.wav",
+      "name": "Quest Finish DRUMS BIG",
+      "path_id": 296,
+      "res": "res://assets/extracted/audio/Quest Finish DRUMS BIG @296.wav",
+      "bytes": 793844,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "curated level-up fanfare"
+    },
+    "boss_victory": {
+      "file": "Triumphant Victory @319.wav",
+      "name": "Triumphant Victory",
+      "path_id": 319,
+      "res": "res://assets/extracted/audio/Triumphant Victory @319.wav",
+      "bytes": 418994,
+      "channel": "sfx",
+      "loop": false,
+      "native_enum": null,
+      "mapping_evidence": "clip name"
+    }
+  },
+  "item_swing_cues": {
+    "101_LaserGun": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "102_FireStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "108_RedSaber": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "109_Staff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "112_SwordBase": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "113_IronSwordBase": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "114_CopperSwordBase": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "115_GoldSwordBase": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "120_Plunger2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "14_PistolSilver": {
+      "enum_value": 0,
+      "enum_name": "None",
+      "cue": null
+    },
+    "175_CannonGun": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "183_Bazooka": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "208_BlueStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "210_GoldStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "212_MagicWand": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "214_HolyStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "231_GreenSaber": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "232_PinkSaber": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "24_CopperPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "251_VolAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "252_VolSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "25_CopperAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "269_Bazooka_T2": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "26_IronPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "272_CannonGun_T2": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "275_Bazooka_T3": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "278_CannonGun_T3": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "27_IronAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "286_LongSword": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "287_LongSwordGold": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "288_LongSwordSapphire": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "289_LongSwordBlood": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "28_GoldPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "290_Poleaxe": {
+      "enum_value": 42,
+      "enum_name": "axe",
+      "cue": "axe_swing"
+    },
+    "291_PoleaxeRed": {
+      "enum_value": 42,
+      "enum_name": "axe",
+      "cue": "axe_swing"
+    },
+    "292_PoleaxeBlue": {
+      "enum_value": 42,
+      "enum_name": "axe",
+      "cue": "axe_swing"
+    },
+    "29_GoldAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "306_WeakBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "308_Bow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "309_SteelBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "30_BlueSaber": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "310_FireBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "311_JadeBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "312_MagmaBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "313_IcyBow": {
+      "enum_value": 45,
+      "enum_name": "bow",
+      "cue": "bow_shot"
+    },
+    "315_GreenGun": {
+      "enum_value": 0,
+      "enum_name": "None",
+      "cue": null
+    },
+    "316_BlueGun": {
+      "enum_value": 0,
+      "enum_name": "None",
+      "cue": null
+    },
+    "31_Pistol": {
+      "enum_value": 0,
+      "enum_name": "None",
+      "cue": null
+    },
+    "321_VolLongSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "331_RubyStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "333_SapphireStaff_BOOBY": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "344_HallowStaff": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "352_HealingStaff": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "354_HealingStaff2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "355_HealingStaff3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "366_HealingStaff4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "374_Torch": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "379_EvilAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "380_HellSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "387_SnowMaker": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "390_CandyStaff": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "395_ColdSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "396_ColdSwordBig": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "397_ColdSword_P1": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "398_ColdSword_P2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "399_ColdSword_P3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "404_RubyStaff2": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "405_YellowSaber": {
+      "enum_value": 13,
+      "enum_name": "lightsaber",
+      "cue": "phase_swing"
+    },
+    "411_RainbowBlade": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "418_MoonBlade1": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "419_MoonBlade2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "420_MoonBlade3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "421_MoonBlade4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "441_Tsurigi": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "442_NinjaStar": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "443_Tsurigi2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "444_IronFist": {
+      "enum_value": 38,
+      "enum_name": "missiles",
+      "cue": "missile_launch"
+    },
+    "446_Tsurigi3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "447_Tsurigi4": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "448_IronFist2": {
+      "enum_value": 38,
+      "enum_name": "missiles",
+      "cue": "missile_launch"
+    },
+    "449_IronFist3": {
+      "enum_value": 38,
+      "enum_name": "missiles",
+      "cue": "missile_launch"
+    },
+    "450_IronFist4": {
+      "enum_value": 38,
+      "enum_name": "missiles",
+      "cue": "missile_launch"
+    },
+    "456_WallHammer": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "457_CandyStickRed": {
+      "enum_value": 44,
+      "enum_name": "phaseweapon",
+      "cue": "energy_charge"
+    },
+    "458_CandyStickGreen": {
+      "enum_value": 44,
+      "enum_name": "phaseweapon",
+      "cue": "energy_charge"
+    },
+    "459_JingleBell": {
+      "enum_value": 47,
+      "enum_name": "JingleBell",
+      "cue": "jingle_bell"
+    },
+    "463_SnowballWeapon": {
+      "enum_value": 18,
+      "enum_name": "fireball",
+      "cue": "fire_cast"
+    },
+    "464_CNYFireCrackerWeapon": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "46_Gradius": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "471_CNYFireCrackerWeaponWeak": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "472_DoubleEdge": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "473_DoubleEdge2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "474_DoubleEdge3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "475_DoubleEdge4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "476_SpearSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "477_SpearSword2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "477_SpearSword3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "487_CandyGiant": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "493_HauntedBell": {
+      "enum_value": 48,
+      "enum_name": "Haunted",
+      "cue": "haunted_strike"
+    },
+    "495_HalloweenSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "496_HellSpike": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "497_Modina4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "498_Modina3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "499_Modina2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "500_Modina1": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "504_Rolva": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "505_LongLance": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "506_LongLance2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "507_LongLance3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "524_MoonBlade5": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "529_EvilAxe2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "530_HellSword2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "546_NightmareBlade1": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "546_NightmareBlade2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "546_NightmareBlade3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "552_ErbiumPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "554_HealingStaff5": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "559_HellSpike2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "560_DarkMoon": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "562_VolLongSwordNVM": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "567_DevilCannon": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "570_DevilCannon2": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "571_DevilCannon3": {
+      "enum_value": 27,
+      "enum_name": "explode",
+      "cue": "explosion"
+    },
+    "576_MoonEclipse": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "577_MoonEclipseB": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "578_MoonEclipseC": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "579_MoonEclipseD": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "584_MoonEclipseE": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "588_RedSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "594_HazardStick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "596_EmperSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "599_ChocoSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "613_Tsurigi5": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "619_MB1": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "620_MB2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "621_MB3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "622_MB4": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "623_MB5": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "626_Pumpsword": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "626_Pumpsword1": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "626_Pumpsword2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "626_Pumpsword3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "628_SnowmanBall": {
+      "enum_value": 47,
+      "enum_name": "JingleBell",
+      "cue": "jingle_bell"
+    },
+    "629_XmasTree": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "629_XmasTree2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "629_XmasTree3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "629_XmasTree4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "638_DragonBlade": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "639_DragonBlade2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "645_DragonBlade3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "652_HellSpike3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "653_IronFist5": {
+      "enum_value": 38,
+      "enum_name": "missiles",
+      "cue": "missile_launch"
+    },
+    "654_Carrot": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "659_CarrotSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerPopCho": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerPopRainbow": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerPopRedbean": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerPopRocket": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerPopstick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "662_SummerWeapon": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_BloodmoonBlade2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "663_Darkmoon2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_DoubleEdge5": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_EvilAxe3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_EvilMoonBlade2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "663_Hellsword3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_IcemoonBlade2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "663_LavamoonBlade2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "663_MagicmoonBlade2": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "663_Modina5": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_NVMBlade2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_Rainbow2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_SpearSword4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "663_VolLongSword2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "664_MoonFork": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "664_MoonSword24": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "681_xmasblade": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "681_xmasbladepart1": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "681_xmasbladepart2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "681_xmasbladepart3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "685_CNYSnakeBlade": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "685_CnyCracker": {
+      "enum_value": 42,
+      "enum_name": "axe",
+      "cue": "axe_swing"
+    },
+    "685_CnyCracker2": {
+      "enum_value": 42,
+      "enum_name": "axe",
+      "cue": "axe_swing"
+    },
+    "687_CarrotUp": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "687_CarrotUp2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "687_CarrotUp3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_ColdSword2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_ColdSword3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_ColdSwordBig2": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_ColdSwordBig3": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_HealingStaff6": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_NightmareBlade4": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "688_WickedPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "689_BloodmoonBlade3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "689_EclipseFang": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "689_EvilMoonBlade3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "689_GemDagger": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "689_IcemoonBlade3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "689_LavamoonBlade3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "689_MagicmoonBlade3": {
+      "enum_value": 43,
+      "enum_name": "longsword",
+      "cue": "long_sword_swing"
+    },
+    "693_CnyHorseBlade": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "693_CnyHorseBladeBlk": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "693_HealingStaff6CNY": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "694_CarrotUp5": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "694_RabbitSlayer": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "78_GoldenNight": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "79_FireBrand": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "80_BlueNight": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "81_Excalibur": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "82_PurpleMist": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "83_Plunger": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "84_KingsMace": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "85_KnightsMantle": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "86_Unlawful": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "87_WoodKing": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "88_HolyKnight": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "89_FiresDevil": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "90_PoisonIvy": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "Sword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "WoodAxe": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "WoodPick": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    },
+    "WoodSword": {
+      "enum_value": 5,
+      "enum_name": "swingSword",
+      "cue": "sword_swing"
+    }
+  },
+  "counts": {
+    "manifest_clips": 51,
+    "mapped_distinct_clips": 27,
+    "cues": 27,
+    "music_cues": 5,
+    "sfx_cues": 22,
+    "active_weapon_tool_items_with_swing_cue": 218,
+    "active_weapon_tool_items_silent_enum_none": 4
+  }
+}

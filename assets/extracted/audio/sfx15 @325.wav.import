@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cugbkgnfqhrm1"
+path="res://.godot/imported/sfx15 @325.wav-6dfadd109f259a5c0fe8e5d5838d8c71.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/sfx15 @325.wav"
+dest_files=["res://.godot/imported/sfx15 @325.wav-6dfadd109f259a5c0fe8e5d5838d8c71.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

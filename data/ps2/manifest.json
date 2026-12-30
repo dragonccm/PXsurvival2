@@ -1,0 +1,43 @@
+{
+  "schema": "ps2-original-runtime-v1",
+  "source_apk": "1.99969",
+  "catalogs": {
+    "items_full": 1003,
+    "units_full": 208,
+    "crafting_original": 218,
+    "plant_recipes": 3,
+    "combine_recipes": 141,
+    "quests_original": 79,
+    "races_original": 18,
+    "spawn_lists": 60,
+    "drop_lists": 48,
+    "zones_original": 24,
+    "iap_original": 131,
+    "pet_components": 26,
+    "teleporters": 42
+  },
+  "item_icons_resolved": 1002,
+  "audio_clips": 51,
+  "localizations": {
+    "en": {
+      "source": "Language.en @249",
+      "terms": 1009
+    },
+    "es": {
+      "source": "Language.es @243",
+      "terms": 1009
+    },
+    "pt": {
+      "source": "Language.pt @247",
+      "terms": 1009
+    },
+    "zh_CN": {
+      "source": "Language.zh-CHS @245",
+      "terms": 1009
+    },
+    "zh_TW": {
+      "source": "Language.zh-CHT @246",
+      "terms": 1009
+    }
+  }
+}

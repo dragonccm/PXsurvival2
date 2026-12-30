@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b851vr7yvb64n"
+path="res://.godot/imported/JingleBell @328.wav-4427ec601c7687218873667095320115.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/JingleBell @328.wav"
+dest_files=["res://.godot/imported/JingleBell @328.wav-4427ec601c7687218873667095320115.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

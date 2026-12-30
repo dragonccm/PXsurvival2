@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://byj18jhmf65fp"
+path="res://.godot/imported/FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo @303.wav-96ca40ce37c9511a04cf1506239ee308.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo @303.wav"
+dest_files=["res://.godot/imported/FIREARM_Sub_Machine_Gun_Model_01b_Fire_Single_RR1_stereo @303.wav-96ca40ce37c9511a04cf1506239ee308.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

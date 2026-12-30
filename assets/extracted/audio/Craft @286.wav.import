@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dcqdssadnrjhq"
+path="res://.godot/imported/Craft @286.wav-d939514a35f99a370a61b849f30cbdc3.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/Craft @286.wav"
+dest_files=["res://.godot/imported/Craft @286.wav-d939514a35f99a370a61b849f30cbdc3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://b0i5i38negl2k"
+path="res://.godot/imported/stoneMine @324.wav-196975fbe2adca3ee6af6c08b2afc6e3.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/stoneMine @324.wav"
+dest_files=["res://.godot/imported/stoneMine @324.wav-196975fbe2adca3ee6af6c08b2afc6e3.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

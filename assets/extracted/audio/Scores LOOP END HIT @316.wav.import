@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cm704me1lckdx"
+path="res://.godot/imported/Scores LOOP END HIT @316.wav-20f9c5714f457d3a2a0df98c34ef7b81.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/Scores LOOP END HIT @316.wav"
+dest_files=["res://.godot/imported/Scores LOOP END HIT @316.wav-20f9c5714f457d3a2a0df98c34ef7b81.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

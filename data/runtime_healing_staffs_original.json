@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "version": "0.21.0",
+  "source": "APK1.99969 ItemAsset raw castMagic/extraMagicAtk/mpUse + runtime_items description",
+  "native_evidence": {
+    "PlayerController.Heals": {
+      "rva": "0x1EB7448",
+      "signature": "Heals(int amount, bool flag) adds int amount to current/max stat fields after multiplier read"
+    },
+    "PlayerController.AddHP": {
+      "rva": "0x1EA74A0",
+      "note": "forwards non-sentinel amount to Heals; exact staff caller/magnitude unresolved"
+    },
+    "WeaponTrigger.Swing": {
+      "rva": "0x270CDFC",
+      "note": "reads raw castMagic+0x380; castMagic>=1 dispatches local cast routine"
+    }
+  },
+  "bridge": {
+    "scope": "solo player self heal; original text says everyone within radius, no allies modeled",
+    "potency": "abs(raw extraMagicAtk=-5)*tier_from_cast_enum",
+    "radius_px": 144.0,
+    "requires_full_raw_mp_payment": true,
+    "full_hp_cast": "MP still spent, restored0, success true",
+    "native_magnitude_recovered": false
+  },
+  "summary": {
+    "healing_weapons": 7,
+    "cast_enums": [
+      10008,
+      10009,
+      10010,
+      10011,
+      10012,
+      10013
+    ],
+    "raw_mp_histogram": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 1
+    },
+    "bridge_potencies": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      30
+    ]
+  },
+  "source_sha256": {
+    "items_full": "e03e4c10f329b0687c148623cc3bb8a4e111d79bd6aeb7394827f4c034c6ec67",
+    "runtime_items": "464f7c18eb25ac9e582090ef010463ab921640c94d25dd21bcc5c16aa9271164"
+  },
+  "weapons": {
+    "352_HealingStaff": {
+      "name": "Healing Staff",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10008,
+      "tier_from_cast_enum": 1,
+      "raw_mp_use": 1,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Equipment-Staff6 @1430.png",
+      "bridge_heal_amount": 5,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "354_HealingStaff2": {
+      "name": "Healing Staff II",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10009,
+      "tier_from_cast_enum": 2,
+      "raw_mp_use": 2,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Equipment-Staff1 @1432.png",
+      "bridge_heal_amount": 10,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "355_HealingStaff3": {
+      "name": "Healing Staff III",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10010,
+      "tier_from_cast_enum": 3,
+      "raw_mp_use": 2,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Equipment-Staff5 @1434.png",
+      "bridge_heal_amount": 15,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "366_HealingStaff4": {
+      "name": "Healing Staff IV",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10011,
+      "tier_from_cast_enum": 4,
+      "raw_mp_use": 3,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Equipment-StaffB1 @1437.png",
+      "bridge_heal_amount": 20,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "554_HealingStaff5": {
+      "name": "Healing Staff5",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10012,
+      "tier_from_cast_enum": 5,
+      "raw_mp_use": 3,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Equipment-Staff10 @1433.png",
+      "bridge_heal_amount": 25,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "688_HealingStaff6": {
+      "name": "Healing Staff",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10013,
+      "tier_from_cast_enum": 6,
+      "raw_mp_use": 4,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/Healing6 @649.png",
+      "bridge_heal_amount": 30,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    },
+    "693_HealingStaff6CNY": {
+      "name": "Healing Staff6CNY",
+      "description": "Consumes mp and heals everyone within radius",
+      "cast_magic_raw": 10013,
+      "tier_from_cast_enum": 6,
+      "raw_mp_use": 3,
+      "raw_extra_magic_atk": -5,
+      "raw_min_damage": 2,
+      "raw_max_damage": 2,
+      "raw_weapon_speed": 3.0,
+      "raw_knockback_multiplier": 1.0,
+      "raw_ammo": "353_HealingBullet",
+      "raw_ammo_damage": 5,
+      "icon": "res://assets/extracted/sprites/CNYHealingStaff6 @752.png",
+      "bridge_heal_amount": 30,
+      "bridge_basis": "abs(raw extraMagicAtk -5)*castMagic tier; provisional, native magnitude unresolved"
+    }
+  }
+}

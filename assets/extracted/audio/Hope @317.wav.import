@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://low07prpbk6v"
+path="res://.godot/imported/Hope @317.wav-db6eb5bc6b315adc66615242efa94ffe.sample"
+
+[deps]
+
+source_file="res://assets/extracted/audio/Hope @317.wav"
+dest_files=["res://.godot/imported/Hope @317.wav-db6eb5bc6b315adc66615242efa94ffe.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0
